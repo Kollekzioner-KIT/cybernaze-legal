@@ -10,7 +10,7 @@
   <meta property="og:image" content="./assets/og_cover.jpg">
   <link rel="icon" type="image/png" href="./assets/favicon.png?v=3">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png?v=3">
-  <link rel="stylesheet" href="./assets/styles.css?v=7">
+  <link rel="stylesheet" href="./assets/styles.css?v=8">
   <title>CyberNaze: Pulse District — космическая тактическая ролевая игра</title>
 </head>
 <body>
@@ -187,6 +187,28 @@
           <figure class="shot-card open-space-feature" data-lb-src="./assets/shots/v5_os_02.webp?v=5" data-lb-caption="Система «Янтарный дрейф»: торговый коридор и живой трафик кораблей">
             <span class="phone-frame"><picture><source srcset="./assets/shots/v5_os_02.webp?v=5" type="image/webp"><img src="./assets/shots/v5_os_02.jpg?v=5" width="720" height="1280" alt="Система «Янтарный дрейф»: торговый коридор и живой трафик кораблей"></picture></span>
             <figcaption><span class="shot-title">Янтарный дрейф</span><span class="shot-desc">Торговый коридор и живой трафик кораблей</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="galaxy-own plate" id="own-galaxy">
+          <div class="section-head">
+            <span class="kicker">Сравнение двух капитанов</span>
+            <h3 id="own-galaxy-title">Каждая галактика — своя</h3>
+            <p class="section-lead">Одни и те же координаты — две разные галактики. Космос CyberNaze создаётся отдельно для каждого капитана: звёзды, планеты, станции и события у каждого свои.</p>
+          </div>
+          <div class="galaxy-pair">
+            <figure class="shot-card" data-lb-src="./assets/shots/os_g1.webp?v=5" data-lb-caption="Система ФР-942: золотая звезда, планеты на орбитах, торговые караваны и сигналы аномалий.">
+              <span class="phone-frame"><picture><source srcset="./assets/shots/os_g1.webp?v=5" type="image/webp"><img src="./assets/shots/os_g1.jpg?v=5" width="720" height="1280" loading="lazy" alt="Система ФР-942: золотая звезда, планеты на орбитах, торговые караваны и сигналы аномалий."></picture></span>
+              <figcaption><span class="shot-title">Система ФР-942</span><span class="shot-desc">Золотая звезда, планеты на орбитах, торговые караваны и сигналы аномалий.</span></figcaption>
+            </figure>
+            <figure class="shot-card" data-lb-src="./assets/shots/os_g2.webp?v=5" data-lb-caption="Те же координаты в другой галактике — система ФР-437 с изумрудной звездой, рудным поясом и орбитальной станцией.">
+              <span class="phone-frame"><picture><source srcset="./assets/shots/os_g2.webp?v=5" type="image/webp"><img src="./assets/shots/os_g2.jpg?v=5" width="720" height="1280" loading="lazy" alt="Те же координаты в другой галактике — система ФР-437 с изумрудной звездой, рудным поясом и орбитальной станцией."></picture></span>
+              <figcaption><span class="shot-title">Система ФР-437</span><span class="shot-desc">Те же координаты в другой галактике: изумрудная звезда, рудный пояс и орбитальная станция.</span></figcaption>
+            </figure>
+          </div>
+          <figure class="shot-card galaxy-event" data-lb-src="./assets/shots/os_g3.webp?v=5" data-lb-caption="Событие Фронтира: древний маяк. Пройдите этапы истории и решите судьбу находки — передать координаты совету или разобрать маяк на кристаллы.">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/os_g3.webp?v=5" type="image/webp"><img src="./assets/shots/os_g3.jpg?v=5" width="720" height="1280" loading="lazy" alt="Событие Фронтира: древний маяк. Пройдите этапы истории и решите судьбу находки — передать координаты совету или разобрать маяк на кристаллы."></picture></span>
+            <figcaption><span class="shot-title">Событие Фронтира: древний маяк</span><span class="shot-desc">Пройдите этапы истории и решите судьбу находки — передать координаты совету или разобрать маяк на кристаллы.</span></figcaption>
           </figure>
         </div>
 
@@ -1449,7 +1471,7 @@
 
       document.querySelectorAll("[data-lb-src]").forEach(function (el) {
         el.addEventListener("click", function () {
-          const parent = el.closest(".gallery-track, .deck-gallery, .planet-gallery, .tab-panel, .open-space-hero") || document;
+          const parent = el.closest(".gallery-track, .deck-gallery, .planet-gallery, .tab-panel, .open-space-hero, .galaxy-own") || document;
           const siblings = Array.from(parent.querySelectorAll("[data-lb-src]"));
           const list = siblings.map(function (n) {
             return { src: n.getAttribute("data-lb-src"), caption: n.getAttribute("data-lb-caption") || "" };

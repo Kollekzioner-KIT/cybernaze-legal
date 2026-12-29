@@ -1905,6 +1905,40 @@ a.btn-soon:hover { color: #fff; border-color: var(--amber); }
 }
 .space-gallery,
 .shipyard-gallery { margin-top: 4px; }
+.galaxy-own {
+  padding: 24px;
+  margin: 0 0 22px;
+}
+.galaxy-own .section-head { margin-bottom: 18px; }
+.galaxy-own h3 {
+  margin: 0 0 10px;
+  font-family: var(--display);
+  font-size: clamp(1.35rem, 2.6vw, 1.9rem);
+  line-height: 1.2;
+  color: #ffffff;
+}
+.galaxy-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 280px));
+  justify-content: center;
+  gap: 18px;
+}
+.galaxy-pair .shot-card,
+.galaxy-event {
+  flex: none;
+  width: 100%;
+  max-width: 280px;
+}
+.galaxy-event {
+  display: block;
+  margin: 18px auto 0;
+}
+@media (max-width: 680px) {
+  .galaxy-own { padding: 16px 12px 18px; }
+  .galaxy-pair { grid-template-columns: minmax(0, 1fr); justify-items: center; }
+  .galaxy-pair .shot-card,
+  .galaxy-event { max-width: 320px; }
+}
 .shot-card-wide { flex-basis: min(520px, 86vw); }
 .phone-frame-wide {
   aspect-ratio: 1440 / 1280;
