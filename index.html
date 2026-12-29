@@ -10,7 +10,7 @@
   <meta property="og:image" content="./assets/og_cover.jpg">
   <link rel="icon" type="image/png" href="./assets/favicon.png?v=3">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png?v=3">
-  <link rel="stylesheet" href="./assets/styles.css?v=4">
+  <link rel="stylesheet" href="./assets/styles.css?v=5">
   <title>CyberNaze: Pulse District — космическая тактическая ролевая игра</title>
 </head>
 <body>
@@ -24,6 +24,7 @@
         <span>CyberNaze <span class="brand-sub">Pulse District</span></span>
       </a>
       <nav class="topnav" aria-label="Разделы страницы">
+        <a href="#news">Новости</a>
         <a href="#ship">Корабль</a>
         <a href="#world">Мир игры</a>
         <a href="#mechanics">Механики</a>
@@ -39,7 +40,7 @@
 
   <main id="top">
     <!-- HERO -->
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero" id="trailer" aria-labelledby="hero-title">
       <div class="hero-bg hero-media" aria-hidden="true">
         <img class="hero-poster" src="./assets/video/poster.jpg?v=3" width="1024" height="576" alt="" fetchpriority="high">
         <video id="hero-video" class="hero-video" autoplay muted loop playsinline preload="none" poster="./assets/video/poster.jpg?v=3" tabindex="-1" data-webm="false" data-mp4="false">
@@ -186,6 +187,70 @@
             <a class="release-privacy" href="./privacy.html">Политика конфиденциальности</a>
           </div>
         </div>
+      </div>
+    </section>
+
+    <!-- NEWS
+         Как добавить новость: скопируйте один блок <article class="plate news-item">,
+         поставьте его первым в .news-list (новые сверху) и заполните дату, заголовок и текст.
+         Картинка и ссылка необязательны. На виду остаются первые 4 карточки;
+         более старые перенесите внутрь блока «Все новости» ниже. -->
+    <section class="section news-section" id="news" aria-labelledby="news-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Сводка с мостика</span>
+          <h2 id="news-title">Новости</h2>
+          <p class="section-lead">Капитан, здесь короткие вести о CyberNaze: что уже готово и куда заглянуть за подробностями.</p>
+        </div>
+
+        <div class="news-list">
+          <!-- NEWS ITEM: 29.12.2026 — первый трейлер -->
+          <article class="plate news-item">
+            <time class="news-date" datetime="2026-12-29">29.12.2026</time>
+            <h3>Первый трейлер CyberNaze</h3>
+            <p>Капитан, первый трейлер CyberNaze уже вышел. Его можно посмотреть на этой странице.</p>
+            <div class="news-links">
+              <a href="#trailer">Смотреть трейлер →</a>
+            </div>
+          </article>
+
+          <!-- NEWS ITEM: 29.12.2026 — Гравидуэль -->
+          <article class="plate news-item">
+            <time class="news-date" datetime="2026-12-29">29.12.2026</time>
+            <h3>В барах открылась «Гравидуэль»</h3>
+            <p>В планетарных барах и подпольных клубах вас ждёт новая барная игра — дуэль с местным соперником. Раунды идут до двух побед, а за победы ждут ранги и трофеи.</p>
+            <div class="news-links">
+              <a href="#duel">Подробнее о Гравидуэли →</a>
+            </div>
+          </article>
+
+          <!-- NEWS ITEM: 28.12.2026 — KIT Studio в RuStore -->
+          <article class="plate news-item">
+            <time class="news-date" datetime="2026-12-28">28.12.2026</time>
+            <h3>KIT Studio зарегистрирована в RuStore</h3>
+            <p>Студия KIT Studio зарегистрирована в RuStore. Мы готовим CyberNaze к выходу на этой площадке.</p>
+            <div class="news-links">
+              <a href="#subscribe">Скоро в RuStore →</a>
+            </div>
+          </article>
+
+          <!-- NEWS ITEM: сообщества Telegram и VK. Дата не указана: в исходных сведениях её нет. -->
+          <article class="plate news-item">
+            <h3>Экипаж ждёт вас в сообществах</h3>
+            <p>Капитан, сообщество CyberNaze уже есть в Telegram и ВКонтакте. Заходите, если хотите быть рядом с экипажем.</p>
+            <div class="news-links">
+              <a href="https://t.me/cybernaze" target="_blank" rel="noopener">Telegram →</a>
+              <a href="https://vk.ru/cybernaze" target="_blank" rel="noopener">ВКонтакте →</a>
+            </div>
+          </article>
+        </div>
+
+        <!-- Если новостей больше четырёх, перенесите более старые карточки сюда, новые сверху. Пустой блок на странице не показывается. -->
+        <details class="news-archive">
+          <summary>Все новости</summary>
+          <div class="news-list news-list-archive">
+          </div>
+        </details>
       </div>
     </section>
 
