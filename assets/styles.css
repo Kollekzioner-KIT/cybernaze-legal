@@ -1697,3 +1697,30 @@ a.btn-soon:hover { color: #fff; border-color: var(--amber); }
 .social-chip:hover, .social-chip:focus-visible { border-color: rgba(120, 220, 255, 0.9); box-shadow: 0 0 14px rgba(80, 180, 255, 0.45); transform: translateY(-1px); }
 .social-tg { border-color: rgba(70, 170, 240, 0.6); }
 .social-vk { border-color: rgba(80, 130, 230, 0.6); }
+
+/* v4: in-game scenes for space and campaign cards */
+.mech-visual.bg-system-ferrum {
+  background:
+    linear-gradient(180deg, rgba(8, 12, 22, 0.02), rgba(8, 12, 22, 0.28)),
+    url("./art/v4_mech_space_ferrum.webp?v=4") center 50%/cover no-repeat;
+}
+.mech-visual.bg-colony {
+  background:
+    linear-gradient(180deg, rgba(8, 12, 22, 0.02), rgba(8, 12, 22, 0.28)),
+    url("./art/v4_mech_campaign_colony.webp?v=4") center 50%/cover no-repeat;
+}
+.mech-grid .mech-visual {
+  height: 240px;
+}
+@media (max-width: 680px) {
+  .mech-visual.bg-system-ferrum {
+    background:
+      linear-gradient(180deg, rgba(8, 12, 22, 0.02), rgba(8, 12, 22, 0.28)),
+      url("./art/v4_mech_space_ferrum_mobile.webp?v=4") center 50%/cover no-repeat;
+  }
+  .mech-visual.bg-colony {
+    background:
+      linear-gradient(180deg, rgba(8, 12, 22, 0.02), rgba(8, 12, 22, 0.28)),
+      url("./art/v4_mech_campaign_colony_mobile.webp?v=4") center 50%/cover no-repeat;
+  }
+}
