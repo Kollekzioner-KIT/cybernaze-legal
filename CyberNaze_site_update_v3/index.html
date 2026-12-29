@@ -1,0 +1,1352 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="CyberNaze: Pulse District — космическая тактическая ролевая игра: 2D-вылазки, фирменная Гравидуэль, орбитальный сканер, живые отсеки корабля, космобой, планетарные высадки, гибридные корабли НИОКР и колонии Фронтира.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CyberNaze: Pulse District — космическая тактическая RPG">
+  <meta property="og:description" content="2D-вылазки, барная Гравидуэль, орбитальный сканер, живые отсеки корабля, тактический космобой, планетарные хабы, гибридные корабли НИОКР и глубокий сюжет.">
+  <meta property="og:image" content="./assets/og_cover.jpg">
+  <link rel="icon" type="image/png" href="./assets/favicon.png?v=3">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png?v=3">
+  <link rel="stylesheet" href="./assets/styles.css?v=3">
+  <title>CyberNaze: Pulse District — космическая тактическая ролевая игра</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top">
+        <picture>
+          <source srcset="./assets/icon.webp?v=3" type="image/webp">
+          <img src="./assets/icon.png?v=3" width="36" height="36" alt="Значок CyberNaze">
+        </picture>
+        <span>CyberNaze <span class="brand-sub">Pulse District</span></span>
+      </a>
+      <nav class="topnav" aria-label="Разделы страницы">
+        <a href="#ship">Корабль</a>
+        <a href="#world">Мир игры</a>
+        <a href="#mechanics">Механики</a>
+        <a href="#planets">Планеты</a>
+        <a href="#duel">Гравидуэль</a>
+        <a href="#gallery">Кадры</a>
+        <a href="#showcase">Витрина</a>
+        <a href="#roadmap">Развитие</a>
+        <a href="#docs">Документы</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg hero-media" aria-hidden="true">
+        <img class="hero-poster" src="./assets/video/poster.jpg?v=3" width="1024" height="576" alt="" fetchpriority="high">
+        <video id="hero-video" class="hero-video" autoplay muted loop playsinline preload="none" poster="./assets/video/poster.jpg?v=3" tabindex="-1" data-webm="false" data-mp4="false">
+          <source data-src="./assets/video/hero_loop.webm?v=3" type="video/webm">
+          <source data-src="./assets/video/hero_loop.mp4?v=3" type="video/mp4">
+        </video>
+        <div class="hero-shade"></div>
+      </div>
+      <button class="hero-video-toggle" id="hero-video-toggle" type="button" hidden aria-controls="hero-video">Пауза фона</button>
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-badge"><span class="hero-badge-dot"></span>Космическая тактическая RPG • Android / RuStore</div>
+          <div class="hero-head">
+            <picture>
+              <source srcset="./assets/icon.webp?v=3" type="image/webp">
+              <img class="hero-icon" src="./assets/icon.png?v=3" width="76" height="76" alt="Логотип CyberNaze">
+            </picture>
+            <div>
+              <h1 class="logo-title" id="hero-title">CyberNaze</h1>
+              <span class="logo-subtitle">Pulse District</span>
+            </div>
+          </div>
+          <p class="hero-lead">
+            Примите командование кораблём на рубеже освоенного космоса. <strong>CyberNaze объединяет сразу несколько жанров в одной истории</strong>: динамичные 2D-вылазки с анимированными позовыми спрайтами, фирменную барную <strong>Гравидуэль</strong>, орбитальный сканер с зондами, тактический космобой, пошаговые высадки на планеты, живые отсеки корабля и его экипаж, гибридные корпуса НИОКР и колонии Фронтира.
+          </p>
+          <div class="cta-row">
+            <!-- После публикации в RuStore замените span ниже на:
+              <a class="btn btn-live" href="https://www.rustore.ru/catalog/app/ru.kit.cybernaze">Скачать в RuStore</a> -->
+            <a class="btn btn-soon" href="#subscribe">Скоро в RuStore</a>
+            <button class="btn btn-primary" type="button" id="trailer-open" aria-haspopup="dialog" aria-controls="trailer-lightbox"><svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false"><path d="M5 3l12 7-12 7z" fill="currentColor"/></svg>Смотреть трейлер</button>
+            <a class="btn btn-ghost" href="#gallery">Кадры из игры</a>
+            <a class="btn btn-ghost" href="#mechanics">Все механики</a>
+          </div>
+          <div class="hero-stats">
+            <div class="stat-chip">
+              <strong>8+ режимов</strong>
+              <span>вылазки, космобой, тактика, бары и Башня</span>
+            </div>
+            <div class="stat-chip">
+              <strong>5 рангов</strong>
+              <span>в фирменной Гравидуэли</span>
+            </div>
+            <div class="stat-chip">
+              <strong>Гибриды НИОКР</strong>
+              <span>«Затмение-М» и «Квантовый Титан»</span>
+            </div>
+            <div class="stat-chip">
+              <strong>Офлайн</strong>
+              <span>локальное сохранение без привязки к сети</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage hero-showcase" id="hero-showcase" aria-roledescription="карусель" aria-label="Витрина кораблей, скинов, дронов и боссов CyberNaze">
+          <div class="hero-ring" aria-hidden="true"></div>
+          <div class="hero-slides">
+            <div class="hero-slide hero-slide-ship is-active" role="group" aria-roledescription="слайд" aria-label="1 из 12" data-slide="0">
+              <span class="hero-slide-badge">Новый корабль</span>
+              <img src="./assets/art/ship_quantum_titan.webp?v=3" width="640" height="640" alt="Гибридный дредноут «Квантовый Титан»" fetchpriority="high" decoding="async">
+              <div class="hero-slide-caption"><strong>«Квантовый Титан»</strong><span>Тяжёлый гибридный дредноут НИОКР с квантовым реактором</span></div>
+            </div>
+            <div class="hero-slide hero-slide-hero" role="group" aria-roledescription="слайд" aria-label="2 из 12" data-slide="1">
+              <span class="hero-slide-badge">Скин</span>
+              <img src="./assets/art/hero_obsidian_archon.webp?v=3" width="640" height="640" alt="Экзоброня «Обсидиановый Архонт»" loading="lazy" decoding="async">
+              <div class="hero-slide-caption"><strong>Обсидиановый Архонт</strong><span>Тяжёлая экзоброня высшего ранга</span></div>
+            </div>
+            <div class="hero-slide hero-slide-ship" role="group" aria-roledescription="слайд" aria-label="3 из 12" data-slide="2">
+              <span class="hero-slide-badge">Гибрид НИОКР</span>
+              <img src="./assets/art/ship_eclipse_m.webp?v=3" width="640" height="640" alt="Стелс-перехватчик «Затмение-М»" loading="lazy" decoding="async">
+              <div class="hero-slide-caption"><strong>«Затмение-М»</strong><span>Стелс-перехватчик с повышенным уклонением</span></div>
+            </div>
+            <div class="hero-slide hero-slide-hero" role="group" aria-roledescription="слайд" aria-label="4 из 12" data-slide="3">
+              <span class="hero-slide-badge">Скин</span>
+              <img src="./assets/art/hero_chrome_valkyrie.webp?v=3" width="640" height="640" alt="Экзокостюм «Хромированная Валькирия»" loading="lazy" decoding="async">
+              <div class="hero-slide-caption"><strong>Хромированная Валькирия</strong><span>Мобильный штурмовой костюм с крыльевыми стабилизаторами</span></div>
+            </div>
+            <div class="hero-slide hero-slide-drone" role="group" aria-roledescription="слайд" aria-label="5 из 12" data-slide="4">
+              <span class="hero-slide-badge">Дрон</span>
+              <img src="./assets/art/drone_gold.webp?v=3" width="640" height="640" alt="Дрон «Золотой Страж»" loading="lazy" decoding="async">
+              <div class="hero-slide-caption"><strong>«Золотой Страж»</strong><span>Автономный спутник огневой поддержки</span></div>
+            </div>
+            <div class="hero-slide hero-slide-ship" role="group" aria-roledescription="слайд" aria-label="6 из 12" data-slide="5">
+              <span class="hero-slide-badge">Флагман</span>
+              <img src="./assets/art/ship_solaris_prime.webp?v=3" width="640" height="640" alt="Флагман «Солярис Прайм»" loading="lazy" decoding="async">
+              <div class="hero-slide-caption"><strong>«Солярис Прайм»</strong><span>Уникальный солнечный флагман дальнего космоса</span></div>
+            </div>
+            <div class="hero-slide hero-slide-hero" role="group" aria-roledescription="слайд" aria-label="7 из 12" data-slide="6">
+              <span class="hero-slide-badge">Скин</span>
+              <img src="./assets/art/hero_neon_phantom.webp?v=3" width="640" height="640" alt="Экзокостюм «Неоновый Фантом»" loading="lazy" decoding="async">
+              <div class="hero-slide-caption"><strong>Неоновый Фантом</strong><span>Тактический костюм скрытных операций</span></div>
+            </div>
+            <div class="hero-slide hero-slide-boss" role="group" aria-roledescription="слайд" aria-label="8 из 12" data-slide="7">
+              <span class="hero-slide-badge">Босс</span>
+              <img src="./assets/art/boss_voltaris.webp?v=3" width="640" height="640" alt="Босс «Колосс Вольтариса»" loading="lazy" decoding="async">
+              <div class="hero-slide-caption"><strong>Колосс Вольтариса</strong><span>Тяжёлый грозовой титан штормового сектора</span></div>
+            </div>
+            <div class="hero-slide hero-slide-hero" role="group" aria-roledescription="слайд" aria-label="9 из 12" data-slide="8">
+              <span class="hero-slide-badge">Скин</span>
+              <img src="./assets/art/hero_crimson_vanguard.webp?v=3" width="640" height="640" alt="Экзокостюм «Багровый Авангард»" loading="lazy" decoding="async">
+              <div class="hero-slide-caption"><strong>Багровый Авангард</strong><span>Штурмовой бронекостюм ближнего прорыва</span></div>
+            </div>
+            <div class="hero-slide hero-slide-drone" role="group" aria-roledescription="слайд" aria-label="10 из 12" data-slide="9">
+              <span class="hero-slide-badge">Дрон</span>
+              <img src="./assets/art/drone_singularity.webp?v=3" width="640" height="640" alt="Дрон «Сингулярность»" loading="lazy" decoding="async">
+              <div class="hero-slide-caption"><strong>«Сингулярность»</strong><span>Экспериментальный гравитационный спутник</span></div>
+            </div>
+            <div class="hero-slide hero-slide-ship" role="group" aria-roledescription="слайд" aria-label="11 из 12" data-slide="10">
+              <span class="hero-slide-badge">Корабль</span>
+              <img src="./assets/art/ship_valkyrie.webp?v=3" width="640" height="640" alt="Ударный фрегат «Валькирия»" loading="lazy" decoding="async">
+              <div class="hero-slide-caption"><strong>«Валькирия»</strong><span>Скоростной ударный фрегат для манёвренного космобоя</span></div>
+            </div>
+            <div class="hero-slide hero-slide-boss" role="group" aria-roledescription="слайд" aria-label="12 из 12" data-slide="11">
+              <span class="hero-slide-badge">Босс</span>
+              <img src="./assets/art/boss_nyx.webp?v=3" width="640" height="640" alt="Босс «Матриарх Никс»" loading="lazy" decoding="async">
+              <div class="hero-slide-caption"><strong>Матриарх Никс</strong><span>Стремительный хищник тёмных туманностей</span></div>
+            </div>
+          </div>
+          <button class="hero-show-arrow hero-show-prev" type="button" aria-label="Предыдущий слайд">&#8592;</button>
+          <button class="hero-show-arrow hero-show-next" type="button" aria-label="Следующий слайд">&#8594;</button>
+          <div class="hero-dots" aria-label="Выбор слайда"><button class="hero-dot is-active" type="button" aria-label="Слайд 1: «Квантовый Титан»" aria-current="true"></button><button class="hero-dot" type="button" aria-label="Слайд 2: Обсидиановый Архонт" aria-current="false"></button><button class="hero-dot" type="button" aria-label="Слайд 3: «Затмение-М»" aria-current="false"></button><button class="hero-dot" type="button" aria-label="Слайд 4: Хромированная Валькирия" aria-current="false"></button><button class="hero-dot" type="button" aria-label="Слайд 5: «Золотой Страж»" aria-current="false"></button><button class="hero-dot" type="button" aria-label="Слайд 6: «Солярис Прайм»" aria-current="false"></button><button class="hero-dot" type="button" aria-label="Слайд 7: Неоновый Фантом" aria-current="false"></button><button class="hero-dot" type="button" aria-label="Слайд 8: Колосс Вольтариса" aria-current="false"></button><button class="hero-dot" type="button" aria-label="Слайд 9: Багровый Авангард" aria-current="false"></button><button class="hero-dot" type="button" aria-label="Слайд 10: «Сингулярность»" aria-current="false"></button><button class="hero-dot" type="button" aria-label="Слайд 11: «Валькирия»" aria-current="false"></button><button class="hero-dot" type="button" aria-label="Слайд 12: Матриарх Никс" aria-current="false"></button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- RELEASE AND SUBSCRIPTION -->
+    <section class="section release-section" id="subscribe" aria-labelledby="release-title">
+      <div class="container">
+        <div class="plate release-card">
+          <div class="release-badge" aria-hidden="true">
+            <svg viewBox="0 0 48 48" width="42" height="42" focusable="false"><rect x="2" y="2" width="44" height="44" rx="13" fill="#fff"/><path d="M18 12.5c-1.1-.6-2.5.2-2.5 1.5v20c0 1.3 1.4 2.1 2.5 1.5l17-10c1.1-.7 1.1-2.3 0-3z" fill="#0077ff"/></svg>
+            <span><small>Android</small><strong>RuStore</strong></span>
+          </div>
+          <div class="release-text">
+            <span class="kicker">Экипаж ждёт капитана</span>
+            <h2 id="release-title">Скоро в RuStore</h2>
+            <p>Восстановите корабль, соберите экипаж и отправляйтесь к звёздам. CyberNaze от KIT Studio скоро выйдет на Android.</p>
+            <span class="release-dev">Разработчик: KIT Studio</span>
+          </div>
+          <div class="release-action">
+            <!-- ПОДПИСКА: укажите ссылку на Яндекс Формы, Telegram или VK в константе SUBSCRIBE_URL в начале <script> внизу этой страницы. -->
+            <a class="btn btn-primary" id="subscribe-btn" href="#subscribe">Сообщить о релизе</a>
+            <p class="subscribe-status" id="subscribe-status" role="status" aria-live="polite"></p>
+            <div class="social-row" aria-label="Сообщество CyberNaze"><a class="social-chip social-tg" href="https://t.me/cybernaze" target="_blank" rel="noopener">Telegram</a><a class="social-chip social-vk" href="https://vk.ru/cybernaze" target="_blank" rel="noopener">ВКонтакте</a><a class="social-chip social-dtf" href="https://dtf.ru/id3190563" target="_blank" rel="noopener">DTF</a><a class="social-chip social-pk" href="https://pikabu.ru/@KITStudio" target="_blank" rel="noopener">Пикабу</a></div>
+            <a class="release-privacy" href="./privacy.html">Политика конфиденциальности</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHIP AND DECKS -->
+    <section class="section" id="ship" aria-labelledby="ship-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Дом капитана на Фронтире</span>
+          <h2 id="ship-title">Корабль и палубы</h2>
+          <p class="section-lead">Капитан, ваш корабль — это дом для всего экипажа. Палубы разделены на отдельные отсеки со своим обликом и назначением, а переходы между ними сопровождаются плавной анимацией.</p>
+        </div>
+
+        <div class="plate deck-prologue">
+          <figure class="shot-card deck-shot deck-prologue-shot" data-lb-src="./assets/shots/v3_deck_13.webp?v=3" data-lb-caption="Пролог • Повреждённый мостик: корабль работает на аварийном питании">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_deck_13.webp?v=3" type="image/webp"><img src="./assets/shots/v3_deck_13.jpg?v=3" width="720" height="1280" loading="lazy" alt="Пролог • Повреждённый мостик — Корабль работает на аварийном питании"></picture></span>
+            <figcaption><span class="shot-title">Пролог • Повреждённый мостик</span><span class="shot-desc">Корабль работает на аварийном питании</span></figcaption>
+          </figure>
+          <div class="deck-prologue-text">
+            <span class="art-role">Пролог</span>
+            <h3>От аварийного питания к первому взлёту</h3>
+            <p>Ваш корабль повреждён: на мостике горит красный свет, а системы работают на аварийном питании. Собирайте детали и ресурсы, следуйте подсказкам экипажа и пройдите <strong>пять этапов ремонта корабля</strong>, чтобы восстановить его и впервые выйти в космос.</p>
+            <h3>Шесть обликов корабельных палуб</h3>
+            <p>Каждая цивилизация строит корабли по-своему. Отсеки оформлены в стиле стартового корабля или одной из пяти цивилизаций:</p>
+            <ul class="deck-chips">
+              <li>Стартовый корабль</li><li>Феррум</li><li>Аксиом</li><li>Никс</li><li>Сотис</li><li>Вольтарис</li>
+            </ul>
+            <p class="deck-note">Набор отсеков зависит от выбранного корпуса.</p>
+            <dl class="deck-sectors">
+              <div><dt>Мостик</dt><dd>Терминал и звёздная карта</dd></div>
+              <div><dt>Инженерный</dt><dd>Мастерская и ремонт</dd></div>
+              <div><dt>Трюм</dt><dd>Запасы и добыча экспедиций</dd></div>
+              <div><dt>Каюты</dt><dd>Жилые помещения экипажа</dd></div>
+              <div><dt>Лаборатория</dt><dd>Исследования и наука</dd></div>
+              <div><dt>Ангар</dt><dd>Подготовка к экспедициям</dd></div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="deck-subhead">
+          <h3>Загляните в разные отсеки</h3>
+          <p>Нажмите на кадр, чтобы рассмотреть отсек подробнее.</p>
+        </div>
+        <div class="deck-gallery">
+          <figure class="shot-card deck-shot " data-lb-src="./assets/shots/v3_deck_09.webp?v=3" data-lb-caption="Стартовый корабль • Инженерный: мастерская, лаборатория и ангар с верфью">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_deck_09.webp?v=3" type="image/webp"><img src="./assets/shots/v3_deck_09.jpg?v=3" width="720" height="1280" loading="lazy" alt="Стартовый корабль • Инженерный — Мастерская, лаборатория и ангар с верфью"></picture></span>
+            <figcaption><span class="shot-title">Стартовый корабль • Инженерный</span><span class="shot-desc">Мастерская, лаборатория и ангар с верфью</span></figcaption>
+          </figure>
+          <figure class="shot-card deck-shot " data-lb-src="./assets/shots/v3_deck_10.webp?v=3" data-lb-caption="Феррум • Инженерный: искры у верстака и стрелка перехода к мостику">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_deck_10.webp?v=3" type="image/webp"><img src="./assets/shots/v3_deck_10.jpg?v=3" width="720" height="1280" loading="lazy" alt="Феррум • Инженерный — Искры у верстака и стрелка перехода к мостику"></picture></span>
+            <figcaption><span class="shot-title">Феррум • Инженерный</span><span class="shot-desc">Искры у верстака и стрелка перехода к мостику</span></figcaption>
+          </figure>
+          <figure class="shot-card deck-shot " data-lb-src="./assets/shots/v3_deck_11.webp?v=3" data-lb-caption="Аксиом • Ангар: внутренние ворота, экзоброня и голограмма корабля">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_deck_11.webp?v=3" type="image/webp"><img src="./assets/shots/v3_deck_11.jpg?v=3" width="720" height="1280" loading="lazy" alt="Аксиом • Ангар — Внутренние ворота, экзоброня и голограмма корабля"></picture></span>
+            <figcaption><span class="shot-title">Аксиом • Ангар</span><span class="shot-desc">Внутренние ворота, экзоброня и голограмма корабля</span></figcaption>
+          </figure>
+          <figure class="shot-card deck-shot " data-lb-src="./assets/shots/v3_deck_12.webp?v=3" data-lb-caption="Никс • Инженерный: пурпурное ядро и голографический рабочий стол">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_deck_12.webp?v=3" type="image/webp"><img src="./assets/shots/v3_deck_12.jpg?v=3" width="720" height="1280" loading="lazy" alt="Никс • Инженерный — Пурпурное ядро и голографический рабочий стол"></picture></span>
+            <figcaption><span class="shot-title">Никс • Инженерный</span><span class="shot-desc">Пурпурное ядро и голографический рабочий стол</span></figcaption>
+          </figure>
+        </div>
+
+        <div class="deck-features">
+          <article class="plate deck-feature">
+            <span class="art-role">Взаимодействие</span>
+            <h3>Всё управление — на самой палубе</h3>
+            <p>Нажимайте на нарисованные в отсеках объекты: терминал, звёздную карту, шлюз, верстак мастерской, межпространственный сундук или лабораторное оборудование.</p>
+          </article>
+          <article class="plate deck-feature">
+            <span class="art-role">Живые отсеки</span>
+            <h3>Корабль не замирает ни на минуту</h3>
+            <p>Мерцают голограммы, рассыпаются искры, клубится пар и перемигиваются огни консолей. У каждой цивилизации свои особенности освещения и эффектов.</p>
+          </article>
+          <article class="plate deck-feature">
+            <span class="art-role">Экипаж</span>
+            <h3>Экипаж и его поручения</h3>
+            <p>Члены экипажа живут в разных отсеках корабля. Знак <strong class="deck-mark">!</strong> указывает на новое поручение, а <strong class="deck-mark">?</strong> — на то, что выполненное задание пора сдать.</p>
+          </article>
+          <article class="plate deck-feature">
+            <span class="art-role">Первые шаги</span>
+            <h3>Подсказки для нового капитана</h3>
+            <p>Мигающая стрелка ведёт новичка к нужному объекту или к переходу в другой отсек, где его ждёт следующее дело.</p>
+          </article>
+        </div>
+
+        <div class="deck-subhead">
+          <h3>20 уровней улучшения и 4 облика каждого корабля</h3>
+          <p>Улучшайте отсеки и части корабля с 1-го по 20-й уровень. Каждые пять уровней образуют отдельную ступень. На новой ступени меняется внешний вид палуб, а для дальнейшего развития предъявляются более высокие требования. На кадрах — мостик стартового корабля.</p>
+        </div>
+        <div class="deck-gallery deck-tiers">
+          <figure class="shot-card deck-shot deck-tier" data-lb-src="./assets/shots/v3_deck_14.webp?v=3" data-lb-caption="Ступень I • Уровни 1–5: базовые ресурсы">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_deck_14.webp?v=3" type="image/webp"><img src="./assets/shots/v3_deck_14.jpg?v=3" width="720" height="1280" loading="lazy" alt="Ступень I • Уровни 1–5 — Базовые ресурсы"></picture></span>
+            <figcaption><span class="shot-title">Ступень I • Уровни&nbsp;<span class="deck-level-range">1–5</span></span><span class="shot-desc">Базовые ресурсы</span></figcaption>
+          </figure>
+          <figure class="shot-card deck-shot deck-tier" data-lb-src="./assets/shots/v3_deck_15.webp?v=3" data-lb-caption="Ступень II • Уровни 6–10: исследования НИОКР и ресурсы колоний">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_deck_15.webp?v=3" type="image/webp"><img src="./assets/shots/v3_deck_15.jpg?v=3" width="720" height="1280" loading="lazy" alt="Ступень II • Уровни 6–10 — Исследования НИОКР и ресурсы колоний"></picture></span>
+            <figcaption><span class="shot-title">Ступень II • Уровни&nbsp;<span class="deck-level-range">6–10</span></span><span class="shot-desc">Исследования НИОКР и ресурсы колоний</span></figcaption>
+          </figure>
+          <figure class="shot-card deck-shot deck-tier" data-lb-src="./assets/shots/v3_deck_16.webp?v=3" data-lb-caption="Ступень III • Уровни 11–15: продвинутые компоненты и репутация">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_deck_16.webp?v=3" type="image/webp"><img src="./assets/shots/v3_deck_16.jpg?v=3" width="720" height="1280" loading="lazy" alt="Ступень III • Уровни 11–15 — Продвинутые компоненты и репутация"></picture></span>
+            <figcaption><span class="shot-title">Ступень III • Уровни&nbsp;<span class="deck-level-range">11–15</span></span><span class="shot-desc">Продвинутые компоненты и репутация</span></figcaption>
+          </figure>
+          <figure class="shot-card deck-shot deck-tier" data-lb-src="./assets/shots/v3_deck_17.webp?v=3" data-lb-caption="Ступень IV • Уровни 16–20: редкие ресурсы и трофеи">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_deck_17.webp?v=3" type="image/webp"><img src="./assets/shots/v3_deck_17.jpg?v=3" width="720" height="1280" loading="lazy" alt="Ступень IV • Уровни 16–20 — Редкие ресурсы и трофеи"></picture></span>
+            <figcaption><span class="shot-title">Ступень IV • Уровни&nbsp;<span class="deck-level-range">16–20</span></span><span class="shot-desc">Редкие ресурсы и трофеи</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORLD AND CREW -->
+    <section class="section" id="world" aria-labelledby="world-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">За пределами освоенных маршрутов</span>
+          <h2 id="world-title">Мир игры</h2>
+          <p class="section-lead">Капитан, на Фронтире у каждого народа свои законы, верфи и интересы. От того, с кем вы заключите союз, зависит, как встретят ваш корабль у следующих врат.</p>
+        </div>
+        <div class="civ-grid">
+          <article class="plate civ-card" style="--civ:#f2b857">
+            <img src="./assets/art/world/civ_ferrum.webp?v=3" width="512" height="512" loading="lazy" alt="Представитель цивилизации Феррум">
+            <div class="civ-body">
+              <span class="civ-tag">Броня и кузницы</span>
+              <h3>Феррум</h3>
+              <p>Гигантские домны Феррума горят над лавовыми каналами, а его тяжёлые броневерфи строят самые прочные дредноуты и осадные орудия сектора.</p>
+            </div>
+          </article>
+          <article class="plate civ-card" style="--civ:#62c8ff">
+            <img src="./assets/art/world/civ_axiom.webp?v=3" width="512" height="512" loading="lazy" alt="Представитель цивилизации Аксиом">
+            <div class="civ-body">
+              <span class="civ-tag">Расчёты и навигация</span>
+              <h3>Аксиом</h3>
+              <p>Над замёрзшими озёрами Аксиома парят бело-лазурные башни. Здесь находятся Академия расчётов и навигационные суперкомпьютеры, благодаря которым корабли находят путь между звёздными вратами.</p>
+            </div>
+          </article>
+          <article class="plate civ-card" style="--civ:#c084fc">
+            <img src="./assets/art/world/civ_nyx.webp?v=3" width="512" height="512" loading="lazy" alt="Представитель цивилизации Никс">
+            <div class="civ-body">
+              <span class="civ-tag">Тени и тайные сделки</span>
+              <h3>Никс</h3>
+              <p>В ночной столице Никса, среди обсидиановых шпилей и парящих рынков, сведения ценятся не меньше кредитов. Контрабандисты и курьеры заключают скрытые сделки в Доках Теней.</p>
+            </div>
+          </article>
+          <article class="plate civ-card" style="--civ:#6ee7b7">
+            <img src="./assets/art/world/civ_sothis.webp?v=3" width="512" height="512" loading="lazy" alt="Представитель цивилизации Сотис">
+            <div class="civ-body">
+              <span class="civ-tag">Торговля и дипломатия</span>
+              <h3>Сотис</h3>
+              <p>Золотые купола, био-террасы и Шпиль Совета делают столицу Сотиса главным местом встречи пяти цивилизаций. Сюда прибывают торговцы и послы, а через центральную сеть врат проходят караваны.</p>
+            </div>
+          </article>
+          <article class="plate civ-card" style="--civ:#818cf8">
+            <img src="./assets/art/world/civ_voltaris.webp?v=3" width="512" height="512" loading="lazy" alt="Представитель цивилизации Вольтарис">
+            <div class="civ-body">
+              <span class="civ-tag">Энергия бурь</span>
+              <h3>Вольтарис</h3>
+              <p>Вольтарис стоит на титановых опорах над грозовыми облаками. Его дуговые катушки питают энергетические верфи и плазменные реакторы, а двойная звезда служит источником редких энергоядер.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="deck-subhead">
+          <h3>Экипаж корабля</h3>
+          <p>После ремонта на палубах собирается команда. Разговаривайте с её членами, выполняйте их поручения и узнавайте их истории.</p>
+        </div>
+        <div class="crew-grid">
+          <article class="plate crew-card crew-ai">
+            <img src="./assets/art/world/crew_vector.webp?v=3" width="512" height="512" loading="lazy" alt="ИИ «ВЕКТОР» — Бортовой компьютер">
+            <div class="crew-body">
+              <h4>ИИ «ВЕКТОР»</h4>
+              <span class="crew-role">Бортовой компьютер</span>
+              <p>Ведёт капитана через все этапы ремонта повреждённого корабля — от поиска энергоядра до первого выхода в космос.</p>
+            </div>
+          </article>
+          <article class="plate crew-card">
+            <img src="./assets/art/world/crew_bastion.webp?v=3" width="512" height="512" loading="lazy" alt="Бастион — Бортинженер • Кузница корпуса">
+            <div class="crew-body">
+              <h4>Бастион</h4>
+              <span class="crew-role">Бортинженер • Кузница корпуса</span>
+              <p>Следит за корпусом и мастерской, берёт детали для починки корабельных узлов и помогает собирать модули экономнее.</p>
+            </div>
+          </article>
+          <article class="plate crew-card">
+            <img src="./assets/art/world/crew_valkyrie.webp?v=3" width="512" height="512" loading="lazy" alt="Валькирия-9 — Штурман-пилот • Эскадра прорыва">
+            <div class="crew-body">
+              <h4>Валькирия-9</h4>
+              <span class="crew-role">Штурман-пилот • Эскадра прорыва</span>
+              <p>Прокладывает курс между опасными поясами обломков и настраивает щиты корабля для космических боёв.</p>
+            </div>
+          </article>
+          <article class="plate crew-card">
+            <img src="./assets/art/world/crew_longinus.webp?v=3" width="512" height="512" loading="lazy" alt="Лонгин-Икс — Офицер разведки • Снайпер-наводчик">
+            <div class="crew-body">
+              <h4>Лонгин-Икс</h4>
+              <span class="crew-role">Офицер разведки • Снайпер-наводчик</span>
+              <p>Отмечает уязвимые места противника ещё до того, как отряд покинет шлюз.</p>
+            </div>
+          </article>
+          <article class="plate crew-card">
+            <img src="./assets/art/world/crew_aegis.webp?v=3" width="512" height="512" loading="lazy" alt="Эгида — Полевой медик • Координатор щитов">
+            <div class="crew-body">
+              <h4>Эгида</h4>
+              <span class="crew-role">Полевой медик • Координатор щитов</span>
+              <p>Управляет дронами-реаниматорами и усиливает личные щиты всего отряда.</p>
+            </div>
+          </article>
+          <article class="plate crew-card">
+            <img src="./assets/art/world/crew_corsair.webp?v=3" width="512" height="512" loading="lazy" alt="Корсар Векс — Снабженец • Торговый брокер">
+            <div class="crew-body">
+              <h4>Корсар Векс</h4>
+              <span class="crew-role">Снабженец • Торговый брокер</span>
+              <p>Знает, где искать ценные трофеи, и умеет выгодно сбывать добычу экспедиций.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- KEY MECHANICS -->
+    <section class="section" id="mechanics" aria-labelledby="mechanics-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Игровой процесс</span>
+          <h2 id="mechanics-title">Ключевые механики вселенной CyberNaze</h2>
+          <p class="section-lead">Каждая экспедиция складывается из связанных систем: орбитальной разведки, вылазок, тактических сражений, развития флота и состязаний в планетарных барах.</p>
+        </div>
+
+        <!-- FEATURED: PUSH-PULL DUEL -->
+        <article class="plate duel-spotlight" id="duel" aria-labelledby="duel-title">
+          <div class="duel-grid">
+            <div>
+              <div class="duel-badge">Фирменная мини-игра вселенной</div>
+              <h3 id="duel-title">Барная Гравидуэль</h3>
+              <p>
+                В планетарных барах и подпольных клубах CyberNaze вас ждут дуэли на арене с механикой режима «Башня». Зажмите палец, отведите его, чтобы выбрать направление, и отпустите, чтобы запустить робота. Он отскакивает от стен и сбивает цели. Вы и соперник по очереди играете на одной и той же арене, а матч идёт <strong>до 2 побед</strong>. Делайте ставки в кредитах, поднимайтесь по лестнице из <strong>5 рангов, от Новичка до Легенды</strong>, и собирайте редкие трофеи.
+              </p>
+              <div class="duel-pills">
+                <span class="duel-pill">Матчи до 2 побед</span>
+                <span class="duel-pill">Ставки в кредитах</span>
+                <span class="duel-pill">5 рангов: Новичок → Легенда</span>
+                <span class="duel-pill">Подпольные модификаторы</span>
+                <span class="duel-pill">Редкие трофеи</span>
+              </div>
+              <div class="duel-meter-wrap">
+                <div class="duel-meter-labels" style="flex-wrap:wrap;gap:8px;margin-bottom:0">
+                  <span class="p-you">Зажмите и отпустите</span>
+                  <span>Рикошеты от стен</span>
+                  <span class="p-npc">Победа по очкам</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="perks-grid" aria-label="Правила Гравидуэли">
+              <div class="perk-card">
+                <img src="./assets/art/perk_chrono.webp?v=3" width="128" height="128" loading="lazy" alt="">
+                <div>
+                  <h4>22 секунды на ход</h4>
+                  <p>Успейте сбить как можно больше целей за отведённое время.</p>
+                </div>
+              </div>
+              <div class="perk-card">
+                <img src="./assets/art/perk_hydraulic.webp?v=3" width="128" height="128" loading="lazy" alt="">
+                <div>
+                  <h4>Очки за рикошеты</h4>
+                  <p>Сбивайте цели после отскоков от стен, чтобы получать больше очков.</p>
+                </div>
+              </div>
+              <div class="perk-card">
+                <img src="./assets/art/perk_signal.webp?v=3" width="128" height="128" loading="lazy" alt="">
+                <div>
+                  <h4>Бонус за скорость</h4>
+                  <p>Очистите арену от всех целей и получите бонус за оставшееся время.</p>
+                </div>
+              </div>
+              <div class="perk-card">
+                <img src="./assets/art/perk_surge.webp?v=3" width="128" height="128" loading="lazy" alt="">
+                <div>
+                  <h4>Рывок колоды</h4>
+                  <p>Усильте следующий рывок и получите двойные очки за сбитые цели.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4 CORE MECHANICS CARDS -->
+        <div class="mech-grid">
+          <article class="plate mech-card">
+            <div class="mech-visual bg-axiom">
+              <img class="mech-art" src="./assets/art/hero_chrome_valkyrie.webp?v=3" width="256" height="256" loading="lazy" alt="2D-вылазка в секторе Аксиомы">
+              <img class="mech-art-secondary" src="./assets/art/drone_singularity.webp?v=3" width="160" height="160" loading="lazy" alt="Боевой дрон Сингулярность">
+            </div>
+            <div class="mech-body">
+              <span class="mech-tag">Экспедиции и аркада</span>
+              <h3>2D-вылазки и режим «Башня»</h3>
+              <p>Динамичные сайдовые рейды с анимированными позовыми спрайтами, 8 тактическими гаджетами, 4 стилями оружия, интерактивными курьёзами и выбором 1 из 3 перков. На контрольных точках вы решаете: эвакуироваться с добычей или рискнуть глубже. В отдельном режиме «Башня» поднимайтесь по этажам и устанавливайте новые рекорды.</p>
+              <ul class="mech-list">
+                <li>Позовая 2D-анимация</li>
+                <li>8 гаджетов и 4 стиля оружия</li>
+                <li>Выбор 1 из 3 перков</li>
+                <li>Режим «Башня»</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="plate mech-card">
+            <div class="mech-visual bg-space">
+              <div class="scanner-stage" aria-hidden="true">
+                <div class="scanner-ring"></div>
+                <div class="scanner-sweep"></div>
+                <img class="scanner-planet" src="./assets/art/planet_axiom.webp?v=3" width="256" height="256" loading="lazy" alt="Орбитальное сканирование планеты">
+                <span class="scanner-blip"></span>
+              </div>
+            </div>
+            <div class="mech-body">
+              <span class="mech-tag">Разведка с орбиты</span>
+              <h3>Орбитальный сканер и добытчики</h3>
+              <p>Перед высадкой исследуйте планету орбитальным сканером: ведите прицел, ловите пики сигнала и запускайте зонды. Так вы найдёте залежи ресурсов, сигналы бедствия, обломки и аномалии. Отправляйте зонды, чтобы установить добытчики на найденных жилах: они накапливают ресурсы, а вы можете забрать их обратно. Берегитесь пиратских налётов или выбирайте добытчики с противовоздушной защитой.</p>
+              <ul class="mech-list">
+                <li>Поиск пиков сигнала</li>
+                <li>Зонды сканирования</li>
+                <li>Добытчики ресурсов</li>
+                <li>Защита от пиратов</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="plate mech-card">
+            <div class="mech-visual bg-space">
+              <img class="mech-art" src="./assets/art/ship_eclipse_m.webp?v=3" width="256" height="256" loading="lazy" alt="Стелс-перехватчик Затмение-М">
+              <img class="mech-art-secondary" src="./assets/art/planet_voltaris.webp?v=3" width="140" height="140" loading="lazy" alt="Грозовая планета Вольтарис">
+            </div>
+            <div class="mech-body">
+              <span class="mech-tag">Космос и поверхность</span>
+              <h3>Космобой, тактика и планетарные хабы</h3>
+              <p>Космические сражения учитывают дистанцию, класс корабля, манёвренность и шанс уклонения. На поверхности вас ждёт карта исследования с движущимися патрулями и пошаговыми боями с ручным выбором цели. Продвижение по карте сохраняется вместе с состоянием задания: прервитесь и вернитесь к экспедиции с того же места. На самих планетах работают уникальные локальные хабы: верфь, рынок, цех, лаборатория и ангар фреймов.</p>
+              <ul class="mech-list">
+                <li>Манёвренность и уклонение</li>
+                <li>Ручной выбор цели</li>
+                <li>Сохранение карты исследования</li>
+                <li>Уникальные хабы планет</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="plate mech-card">
+            <div class="mech-visual bg-space">
+              <img class="mech-art" src="./assets/art/ship_solaris_prime.webp?v=3" width="256" height="256" loading="lazy" alt="Флагман Солярис Прайм">
+              <img class="mech-art-secondary" src="./assets/art/drone_gold.webp?v=3" width="150" height="150" loading="lazy" alt="Дрон Золотой Страж">
+            </div>
+            <div class="mech-body">
+              <span class="mech-tag">Кампания и стратегия</span>
+              <h3>Сюжет, расследования, колонии и НИОКР</h3>
+              <p>История начинается на повреждённом корабле с аварийного питания и пяти этапов ремонта. Дальше капитана ждут многоступенчатые сюжетные, фракционные и детективные задания с внутриигровыми досье, уликами и моральным выбором. Развивайте колонии на Фронтире, стройте инфраструктуру, исследуйте ветки НИОКР ради гибридных кораблей и играйте в удобном темпе с надёжным локальным сохранением.</p>
+              <ul class="mech-list">
+                <li>Внутриигровые досье</li>
+                <li>Колонии Фронтира</li>
+                <li>Ветки НИОКР</li>
+                <li>Локальное сохранение</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PLANETARY EXPLORATION -->
+    <section class="section" id="planets" aria-labelledby="planets-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">От орбиты до поверхности</span>
+          <h2 id="planets-title">Планетарные исследования</h2>
+          <p class="section-lead">Капитан, каждая планета хранит свои тайны. Сначала разведайте её с орбиты, а затем решите, что делать с каждой находкой: добывать ресурсы, разгадывать загадки или высадить отряд.</p>
+        </div>
+
+        <div class="plate planet-flow">
+          <ol class="planet-steps">
+            <li class="planet-step">
+              <span class="planet-step-num">1</span>
+              <div><h3>Сканирование с орбиты</h3><p>Ведите сканер над планетой и ищите точки интереса. Чем ближе прицел к находке, тем чаще и сильнее пульсирует сигнал сканера и отклик вибрации, а захват цели отмечает отдельный звук.</p></div>
+            </li>
+            <li class="planet-step">
+              <span class="planet-step-num">2</span>
+              <div><h3>Жилы ресурсов и добытчики</h3><p>На найденной жиле отправьте зонд и установите добытчик. Моделей несколько: Мк-1, «Груз Мк-2», «Бастион» с противовоздушной защитой и «Квант-ПВО». Добытчик копит ресурсы в бункере, его можно забрать обратно на корабль, но пираты могут устроить налёт.</p></div>
+            </li>
+            <li class="planet-step">
+              <span class="planet-step-num">3</span>
+              <div><h3>Орбитальные события</h3><p>Сигналы бедствия, обломки, аномалии и забытые ретрансляторы открывают иллюстрированный текстовый квест с выбором решения или мини-головоломку.</p></div>
+            </li>
+            <li class="planet-step">
+              <span class="planet-step-num">4</span>
+              <div><h3>Высадка отряда</h3><p>Высадите отряд в точке посадки и откройте карту исследования поверхности. Продвижение сохраняется, если экспедицию прервать или эвакуировать отряд, а на поверхности ждут пошаговые тактические бои.</p></div>
+            </li>
+          </ol>
+        </div>
+
+        <div class="planet-shots planet-gallery">
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_orbital_scan.webp?v=3" data-lb-caption="Орбитальное сканирование «Ледяной жилы»: найденные точки интереса, добытчики на жилах и выбор модели добытчика">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_orbital_scan.webp?v=3" type="image/webp"><img src="./assets/shots/v3_orbital_scan.jpg?v=3" width="720" height="1280" loading="lazy" alt="Орбитальное сканирование планеты Ледяная жила"></picture></span>
+            <figcaption><span class="shot-title">Орбитальное сканирование</span><span class="shot-desc">Планета, точки интереса, добытчики и выбор модели</span></figcaption>
+          </figure>
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_extractor_raid.webp?v=3" data-lb-caption="Добытчик «Бастион» под атакой пиратов: отразить налёт, собрать добычу из бункера или забрать добытчик обратно на корабль">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_extractor_raid.webp?v=3" type="image/webp"><img src="./assets/shots/v3_extractor_raid.jpg?v=3" width="720" height="1280" loading="lazy" alt="Карточка добытчика Бастион, атакованного пиратами"></picture></span>
+            <figcaption><span class="shot-title">Добытчик под атакой пиратов</span><span class="shot-desc">Налёт пиратов: отбить атаку, собрать добычу или отозвать добытчик</span></figcaption>
+          </figure>
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_poi_quest.webp?v=3" data-lb-caption="Орбитальное событие «Квантовый феномен»: иллюстрированный текстовый квест с выбором решения">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_poi_quest.webp?v=3" type="image/webp"><img src="./assets/shots/v3_poi_quest.jpg?v=3" width="720" height="1280" loading="lazy" alt="Иллюстрированный текстовый квест Квантовый феномен"></picture></span>
+            <figcaption><span class="shot-title">Орбитальное событие</span><span class="shot-desc">Иллюстрированный текстовый квест с выбором решения</span></figcaption>
+          </figure>
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_poi_relay.webp?v=3" data-lb-caption="Заброшенный ретранслятор: мини-головоломка со взломом контура древнего узла связи">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_poi_relay.webp?v=3" type="image/webp"><img src="./assets/shots/v3_poi_relay.jpg?v=3" width="720" height="1280" loading="lazy" alt="Заброшенный ретранслятор с мини-головоломкой"></picture></span>
+            <figcaption><span class="shot-title">Заброшенный ретранслятор</span><span class="shot-desc">Мини-головоломка: взломайте контур древнего узла связи</span></figcaption>
+          </figure>
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_screen_05.webp?v=3" data-lb-caption="Исследование поверхности планеты: карта экспедиции, патрули и сохранение продвижения при прерывании или эвакуации">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_screen_05.webp?v=3" type="image/webp"><img src="./assets/shots/v3_screen_05.jpg?v=3" width="720" height="1280" loading="lazy" alt="Карта исследования поверхности планеты"></picture></span>
+            <figcaption><span class="shot-title">Исследование поверхности</span><span class="shot-desc">Карта экспедиции с сохранением продвижения и патрулями</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVE GAMEPLAY GALLERY -->
+    <section class="section" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="gallery-bar">
+          <div class="section-head" style="margin-bottom:0">
+            <span class="kicker">Реальный геймплей</span>
+            <h2 id="gallery-title">Живые моменты из игры</h2>
+            <p class="section-lead">Нажмите на любой кадр, чтобы открыть его на весь экран.</p>
+          </div>
+          <div class="gallery-nav" aria-label="Навигация по галерее">
+            <button class="icon-btn" type="button" id="gal-prev" aria-label="Предыдущие кадры">&#8592;</button>
+            <button class="icon-btn" type="button" id="gal-next" aria-label="Следующие кадры">&#8594;</button>
+          </div>
+        </div>
+
+        <div class="gallery-track" id="gallery-track">
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_screen_01.webp?v=3" data-lb-caption="2D-вылазка в секторе Аксиомы: анимированный бой, гаджеты и выбор тактических перков">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_screen_01.webp?v=3" type="image/webp"><img src="./assets/shots/v3_screen_01.jpg?v=3" width="720" height="1280" loading="lazy" alt="2D-вылазка в секторе Аксиомы"></picture></span>
+            <figcaption><span class="shot-title">2D-вылазка в секторе</span><span class="shot-desc">Боевые волны, гаджеты, курьёзы и контрольные точки</span></figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_terminal.webp?v=3" data-lb-caption="Бортовой терминал: задания, отряд, межпространственный сундук и снабжение">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_terminal.webp?v=3" type="image/webp"><img src="./assets/shots/v3_terminal.jpg?v=3" width="720" height="1280" loading="lazy" alt="Бортовой терминал — Задания, отряд, межпространственный сундук и снабжение"></picture></span>
+            <figcaption><span class="shot-title">Бортовой терминал</span><span class="shot-desc">Задания, отряд, межпространственный сундук и снабжение</span></figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_screen_02.webp?v=3" data-lb-caption="Звёздная система Аксиома-Прайм: планеты, научные маяки, караваны и маршруты">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_screen_02.webp?v=3" type="image/webp"><img src="./assets/shots/v3_screen_02.jpg?v=3" width="720" height="1280" loading="lazy" alt="Карта звёздной системы Аксиома-Прайм"></picture></span>
+            <figcaption><span class="shot-title">Звёздная система</span><span class="shot-desc">Живые орбиты, станции, караваны и точки интереса</span></figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_screen_03.webp?v=3" data-lb-caption="Тактический космобой: секторы обстрела, манёвренность, уклонение и туманности">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_screen_03.webp?v=3" type="image/webp"><img src="./assets/shots/v3_screen_03.jpg?v=3" width="720" height="1280" loading="lazy" alt="Космический бой в секторе"></picture></span>
+            <figcaption><span class="shot-title">Тактический космобой</span><span class="shot-desc">Дистанция, шанс попадания и экспериментальные орудия</span></figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_screen_04.webp?v=3" data-lb-caption="Пошаговая тактика на планете: ручной выбор цели, укрытия и боевые способности">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_screen_04.webp?v=3" type="image/webp"><img src="./assets/shots/v3_screen_04.jpg?v=3" width="720" height="1280" loading="lazy" alt="Пошаговая тактика на поверхности планеты"></picture></span>
+            <figcaption><span class="shot-title">Пошаговая тактика</span><span class="shot-desc">Ручной выбор цели, гранаты, укрытия и трассеры</span></figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_screen_05.webp?v=3" data-lb-caption="Экспедиция по поверхности планеты: карта исследования с сохранением продвижения и патрули">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_screen_05.webp?v=3" type="image/webp"><img src="./assets/shots/v3_screen_05.jpg?v=3" width="720" height="1280" loading="lazy" alt="Экспедиция по поверхности планеты"></picture></span>
+            <figcaption><span class="shot-title">Поверхность планеты</span><span class="shot-desc">Исследование местности, патрули и сохранение продвижения</span></figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_orbital_scan.webp?v=3" data-lb-caption="Орбитальное сканирование планеты: точки интереса, добытчики на жилах и выбор модели добытчика">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_orbital_scan.webp?v=3" type="image/webp"><img src="./assets/shots/v3_orbital_scan.jpg?v=3" width="720" height="1280" loading="lazy" alt="Орбитальное сканирование планеты Ледяная жила: точки интереса и добытчики"></picture></span>
+            <figcaption><span class="shot-title">Орбитальное сканирование</span><span class="shot-desc">Точки интереса, добытчики на жилах и зонды</span></figcaption>
+          </figure>
+
+          <figure class="shot-card" data-lb-src="./assets/shots/v3_screen_08.webp?v=3" data-lb-caption="Родная планета и колонии Фронтира: добыча ресурсов и строительство комплексов">
+            <span class="phone-frame"><picture><source srcset="./assets/shots/v3_screen_08.webp?v=3" type="image/webp"><img src="./assets/shots/v3_screen_08.jpg?v=3" width="720" height="1280" loading="lazy" alt="Колония на родной планете"></picture></span>
+            <figcaption><span class="shot-title">Колонии и добыча</span><span class="shot-desc">Развитие родного мира и постов на Фронтире</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE ART SHOWCASE -->
+    <section class="section" id="showcase" aria-labelledby="showcase-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Детальные арты из игры</span>
+          <h2 id="showcase-title">Флот, герои и боссы секторов</h2>
+          <p class="section-lead">Переключайте разделы, чтобы рассмотреть гибридные корабли ветки НИОКР, боевые экзокостюмы, дронов и стражей Фронтира в полном разрешении.</p>
+        </div>
+
+        <div class="tabs" role="tablist" aria-label="Категории витрины">
+          <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab="fleet">Флот и гибриды НИОКР</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="heroes">Герои и дроны</button>
+          <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="bosses">Боссы секторов</button>
+        </div>
+
+        <!-- TAB 1: FLEET -->
+        <div class="tab-panel active" id="tab-fleet" role="tabpanel">
+          <div class="showcase-grid">
+            <article class="art-card accent-violet" data-lb-src="./assets/art/ship_eclipse_m.webp?v=3" data-lb-caption="«Затмение-М» — гибридный стелс-перехватчик ветки НИОКР с повышенным уклонением и ускоренным перелётом">
+              <div class="art-pedestal"><img src="./assets/art/ship_eclipse_m.webp?v=3" width="320" height="320" loading="lazy" alt="Гибридный корабль Затмение-М"></div>
+              <div class="art-info">
+                <span class="art-role">Гибрид НИОКР • Стелс</span>
+                <h3>«Затмение-М»</h3>
+                <p>Скрытный перехватчик с высоким уклонением, обсидиановой обшивкой и ускоренным гиперпереходом.</p>
+              </div>
+            </article>
+
+            <article class="art-card" data-lb-src="./assets/art/ship_quantum_titan.webp?v=3" data-lb-caption="«Квантовый Титан» — тяжёлый гибридный дредноут НИОКР с квантовым реактором и усиленными щитами">
+              <div class="art-pedestal"><img src="./assets/art/ship_quantum_titan.webp?v=3" width="320" height="320" loading="lazy" alt="Гибридный дредноут Квантовый Титан"></div>
+              <div class="art-info">
+                <span class="art-role">Гибрид НИОКР • Дредноут</span>
+                <h3>«Квантовый Титан»</h3>
+                <p>Флагманский линкор прорыва с расширенными орудийными слотами и мощным квантовым щитом.</p>
+              </div>
+            </article>
+
+            <article class="art-card accent-amber" data-lb-src="./assets/art/ship_solaris_prime.webp?v=3" data-lb-caption="«Солярис Прайм» — уникальный солнечный флагман дальнего космоса">
+              <div class="art-pedestal"><img src="./assets/art/ship_solaris_prime.webp?v=3" width="320" height="320" loading="lazy" alt="Флагман Солярис Прайм"></div>
+              <div class="art-info">
+                <span class="art-role">Флагман • Энергетика</span>
+                <h3>«Солярис Прайм»</h3>
+                <p>Экспериментальный корабль с ядром высокой плотности и выдающимся запасом энергии для спецсистем.</p>
+              </div>
+            </article>
+
+            <article class="art-card" data-lb-src="./assets/art/ship_valkyrie.webp?v=3" data-lb-caption="«Валькирия» — скоростной ударный фрегат для агрессивного манёвренного космобоя">
+              <div class="art-pedestal"><img src="./assets/art/ship_valkyrie.webp?v=3" width="320" height="320" loading="lazy" alt="Ударный фрегат Валькирия"></div>
+              <div class="art-info">
+                <span class="art-role">Ударный фрегат</span>
+                <h3>«Валькирия»</h3>
+                <p>Лёгкий и смертоносный силуэт, созданный для быстрых атак, фланговых манёвров и перехвата.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB 2: HEROES & DRONES -->
+        <div class="tab-panel" id="tab-heroes" role="tabpanel">
+          <div class="showcase-grid grid-3">
+            <article class="art-card accent-violet" data-lb-src="./assets/art/hero_obsidian_archon.webp?v=3" data-lb-caption="Обсидиановый Архонт — тяжёлая экзоброня высшего ранга с усиленным силуэтом">
+              <div class="art-pedestal"><img src="./assets/art/hero_obsidian_archon.webp?v=3" width="280" height="280" loading="lazy" alt="Обсидиановый Архонт"></div>
+              <div class="art-info">
+                <span class="art-role">Экзоброня • Штурм</span>
+                <h3>Обсидиановый Архонт</h3>
+                <p>Массивный обсидиановый доспех с фиолетовыми энергоконтурами для глубоких рейдов.</p>
+              </div>
+            </article>
+
+            <article class="art-card" data-lb-src="./assets/art/hero_chrome_valkyrie.webp?v=3" data-lb-caption="Хромированная Валькирия — мобильный штурмовой костюм с крыльевыми стабилизаторами">
+              <div class="art-pedestal"><img src="./assets/art/hero_chrome_valkyrie.webp?v=3" width="280" height="280" loading="lazy" alt="Хромированная Валькирия"></div>
+              <div class="art-info">
+                <span class="art-role">Экзоброня • Мобильность</span>
+                <h3>Хромированная Валькирия</h3>
+                <p>Сверхлёгкий титаново-хромовый комплект для стремительных 2D-вылазок.</p>
+              </div>
+            </article>
+
+            <article class="art-card accent-amber" data-lb-src="./assets/art/hero_crimson_vanguard.webp?v=3" data-lb-caption="Багровый Авангард — штурмовой бронекостюм ближнего прорыва">
+              <div class="art-pedestal"><img src="./assets/art/hero_crimson_vanguard.webp?v=3" width="280" height="280" loading="lazy" alt="Багровый Авангард"></div>
+              <div class="art-info">
+                <span class="art-role">Экзоброня • Авангард</span>
+                <h3>Багровый Авангард</h3>
+                <p>Усиленные композитные пластины и высокая устойчивость в затяжных перестрелках.</p>
+              </div>
+            </article>
+
+            <article class="art-card" data-lb-src="./assets/art/hero_neon_phantom.webp?v=3" data-lb-caption="Неоновый Фантом — тактический костюм скрытных операций и разведки">
+              <div class="art-pedestal"><img src="./assets/art/hero_neon_phantom.webp?v=3" width="280" height="280" loading="lazy" alt="Неоновый Фантом"></div>
+              <div class="art-info">
+                <span class="art-role">Экзоброня • Разведка</span>
+                <h3>Неоновый Фантом</h3>
+                <p>Точный огонь, минимальный профиль и быстрая работа с тактическими гаджетами.</p>
+              </div>
+            </article>
+
+            <article class="art-card accent-amber" data-lb-src="./assets/art/drone_gold.webp?v=3" data-lb-caption="Дрон «Золотой Страж» — автономный спутник огневой поддержки">
+              <div class="art-pedestal"><img src="./assets/art/drone_gold.webp?v=3" width="240" height="240" loading="lazy" alt="Дрон Золотой Страж"></div>
+              <div class="art-info">
+                <span class="art-role">Боевой дрон</span>
+                <h3>«Золотой Страж»</h3>
+                <p>Прикрывает капитана в вылазках, добивает цели и усиливает щитовой контур.</p>
+              </div>
+            </article>
+
+            <article class="art-card accent-violet" data-lb-src="./assets/art/drone_singularity.webp?v=3" data-lb-caption="Дрон «Сингулярность» — экспериментальный гравитационный спутник">
+              <div class="art-pedestal"><img src="./assets/art/drone_singularity.webp?v=3" width="240" height="240" loading="lazy" alt="Дрон Сингулярность"></div>
+              <div class="art-info">
+                <span class="art-role">Экспериментальный дрон</span>
+                <h3>«Сингулярность»</h3>
+                <p>Генерирует гравитационные импульсы, дестабилизируя броню элитных врагов.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- TAB 3: BOSSES -->
+        <div class="tab-panel" id="tab-bosses" role="tabpanel">
+          <div class="showcase-grid">
+            <article class="art-card accent-amber" data-lb-src="./assets/art/boss_voltaris.webp?v=3" data-lb-caption="Колосс Вольтариса — тяжёлый грозовой титан-хранитель штормового сектора">
+              <div class="art-pedestal"><img src="./assets/art/boss_voltaris.webp?v=3" width="280" height="280" loading="lazy" alt="Босс Колосс Вольтариса"></div>
+              <div class="art-info">
+                <span class="art-role">Босс сектора Вольтарис</span>
+                <h3>Колосс Вольтариса</h3>
+                <p>Индустриальный титан с дуговыми катушками и сокрушительными электроударами.</p>
+              </div>
+            </article>
+
+            <article class="art-card" data-lb-src="./assets/art/boss_axiom.webp?v=3" data-lb-caption="Архонт Аксиомы — элитный боевой конструкт с орбитальными щитовыми модулями">
+              <div class="art-pedestal"><img src="./assets/art/boss_axiom.webp?v=3" width="280" height="280" loading="lazy" alt="Босс Архонт Аксиомы"></div>
+              <div class="art-info">
+                <span class="art-role">Босс сектора Аксиома</span>
+                <h3>Архонт Аксиомы</h3>
+                <p>Верховный страж цитадели, защищённый гексагональными энергопанелями.</p>
+              </div>
+            </article>
+
+            <article class="art-card accent-violet" data-lb-src="./assets/art/boss_nyx.webp?v=3" data-lb-caption="Матриарх Никс — стремительный хищник тёмных туманностей">
+              <div class="art-pedestal"><img src="./assets/art/boss_nyx.webp?v=3" width="280" height="280" loading="lazy" alt="Босс Матриарх Никс"></div>
+              <div class="art-info">
+                <span class="art-role">Босс сектора Никс</span>
+                <h3>Матриарх Никс</h3>
+                <p>Опасный противник из глубин туманности, подавляющий щиты сериями атак.</p>
+              </div>
+            </article>
+
+            <article class="art-card accent-violet" data-lb-src="./assets/art/boss_obsidian.webp?v=3" data-lb-caption="Обсидиановая Сингулярность — повелитель аномального разлома Фронтира">
+              <div class="art-pedestal"><img src="./assets/art/boss_obsidian.webp?v=3" width="280" height="280" loading="lazy" alt="Босс Обсидиановая Сингулярность"></div>
+              <div class="art-info">
+                <span class="art-role">Босс Фронтира</span>
+                <h3>Обсидиановая Сингулярность</h3>
+                <p>Аномальная сущность с гравитационным ядром, испытывающая предел вашей экипировки.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ROADMAP -->
+    <section class="section" id="roadmap" aria-labelledby="roadmap-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Планы развития</span>
+          <h2 id="roadmap-title">Дорожная карта</h2>
+          <p class="section-lead">CyberNaze развивается поэтапно: от мобильного релиза в RuStore до новых классов кораблей, сюжетных глав и выхода на ПК.</p>
+        </div>
+
+        <ol class="roadmap-grid">
+          <li class="plate road-item">
+            <span class="road-num">01</span>
+            <h3>Мобильный релиз в RuStore</h3>
+            <p>Запуск полной версии на Android с позовыми 2D-вылазками, Гравидуэлью, орбитальным сканером, локальным сохранением и игрой офлайн.</p>
+          </li>
+          <li class="plate road-item">
+            <span class="road-num">02</span>
+            <h3>Новые классы кораблей</h3>
+            <p>Расширение верфи и веток НИОКР: новые корпуса, дополнительные отсеки палуб и экспериментальное вооружение.</p>
+          </li>
+          <li class="plate road-item">
+            <span class="road-num">03</span>
+            <h3>Сюжетные DLC и расширение Фронтира</h3>
+            <p>Новые главы кампании, детективные расследования, сектора, боссы и постройки для колоний.</p>
+          </li>
+          <li class="plate road-item">
+            <span class="road-num">04</span>
+            <h3>ПК-версия в VK Play и новые платформы</h3>
+            <p>Выход компьютерной версии в VK Play с адаптацией под широкий экран, а также развитие версий для iPhone и iPad.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- DOCS & SUPPORT -->
+    <section class="section" id="docs" aria-labelledby="docs-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Официальная информация</span>
+          <h2 id="docs-title">Документы и поддержка</h2>
+        </div>
+
+        <div class="docs-grid">
+          <a class="plate doc-card" href="./privacy.html">
+            <h3>Политика конфиденциальности</h3>
+            <p>Порядок обработки и защиты данных игроков в соответствии с 152-ФЗ.</p>
+            <span class="doc-link">Открыть документ →</span>
+          </a>
+          <a class="plate doc-card" href="./terms.html">
+            <h3>Пользовательское соглашение</h3>
+            <p>Условия использования игры CyberNaze, внутриигровых покупок и сервисов.</p>
+            <span class="doc-link">Открыть документ →</span>
+          </a>
+          <a class="plate doc-card" href="mailto:kit40k@yandex.ru">
+            <h3>Поддержка и обратная связь</h3>
+            <p>Вопросы по игре, отчёты об ошибках и предложения по развитию проекта.</p>
+            <span class="doc-link">kit40k@yandex.ru →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-brand">
+          <picture>
+            <source srcset="./assets/icon.webp?v=3" type="image/webp">
+            <img src="./assets/icon.png?v=3" width="42" height="42" alt="Значок CyberNaze">
+          </picture>
+          <div>
+            <strong>CyberNaze: Pulse District</strong>
+            <span>Космическая тактическая ролевая игра</span>
+          </div>
+        </div>
+        <p>© 2026 KIT Studio • ИП Токмаков Кирилл Игоревич. Все права защищены.</p>
+      </div>
+      <div>
+        <h3>Документы</h3>
+        <ul>
+          <li><a href="./privacy.html">Политика конфиденциальности</a></li>
+          <li><a href="./terms.html">Пользовательское соглашение</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Сообщество</h3>
+        <ul>
+          <li><a href="https://t.me/cybernaze" target="_blank" rel="noopener">Telegram</a></li>
+          <li><a href="https://vk.ru/cybernaze" target="_blank" rel="noopener">ВКонтакте</a></li>
+          <li><a href="https://dtf.ru/id3190563" target="_blank" rel="noopener">DTF</a></li>
+          <li><a href="https://pikabu.ru/@KITStudio" target="_blank" rel="noopener">Пикабу</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Контакты</h3>
+        <ul>
+          <li>Разработчик: KIT Studio</li>
+          <li>Почта: <a href="mailto:kit40k@yandex.ru">kit40k@yandex.ru</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр изображения">
+    <button class="lightbox-close" type="button" id="lb-close" aria-label="Закрыть">&times;</button>
+    <button class="lightbox-nav lightbox-prev" type="button" id="lb-prev" aria-label="Предыдущее изображение">&#8592;</button>
+    <div class="lightbox-inner">
+      <img id="lb-img" src="./assets/shots/v3_screen_01.webp?v=3" alt="">
+      <div class="lightbox-caption" id="lb-caption"></div>
+    </div>
+    <button class="lightbox-nav lightbox-next" type="button" id="lb-next" aria-label="Следующее изображение">&#8594;</button>
+  </div>
+
+  <!-- TRAILER LIGHTBOX -->
+  <dialog class="trailer-lightbox" id="trailer-lightbox" aria-labelledby="trailer-title">
+    <div class="trailer-panel">
+      <div class="trailer-head">
+        <h2 id="trailer-title">CyberNaze — сюжетный трейлер</h2>
+        <button class="trailer-close" id="trailer-close" type="button" aria-label="Закрыть трейлер" autofocus>&times;</button>
+      </div>
+      <div class="trailer-screen">
+        <video id="trailer-video" controls playsinline preload="none" data-src="./assets/video/CyberNaze_trailer_16x9.mp4?v=3" data-enabled="true" hidden></video>
+        <img id="trailer-fallback" src="./assets/video/poster.jpg?v=3" width="1024" height="576" alt="CyberNaze" loading="lazy">
+      </div>
+      <p class="trailer-status" id="trailer-status" role="status" aria-live="polite"></p>
+    </div>
+  </dialog>
+
+  <script>
+    (function () {
+      // Подписка на новость о релизе.
+      // Замените "#subscribe" ссылкой на Яндекс Формы, Telegram или VK, например "https://forms.yandex.ru/...".
+      const SUBSCRIBE_URL = "https://t.me/cybernaze";
+
+      // Subscription
+      const subscribeBtn = document.getElementById("subscribe-btn");
+      const subscribeStatus = document.getElementById("subscribe-status");
+      const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+      const connection = navigator.connection || navigator.mozConnection || navigator.webkitConnection;
+      const mobileQuery = window.matchMedia("(max-width: 768px), (pointer: coarse)");
+
+      subscribeBtn.setAttribute("href", SUBSCRIBE_URL);
+      if (SUBSCRIBE_URL && SUBSCRIBE_URL !== "#subscribe") {
+        subscribeBtn.target = "_blank";
+        subscribeBtn.rel = "noopener noreferrer";
+      }
+      subscribeBtn.addEventListener("click", function (e) {
+        if (SUBSCRIBE_URL && SUBSCRIBE_URL !== "#subscribe") return;
+        e.preventDefault();
+        subscribeStatus.textContent = "Подписка откроется перед релизом";
+        document.getElementById("subscribe").scrollIntoView({
+          behavior: reducedMotion.matches ? "auto" : "smooth",
+          block: "start"
+        });
+      });
+
+      // Hero video: sources are attached only when motion and data usage are allowed.
+      const heroVideo = document.getElementById("hero-video");
+      const heroPoster = document.querySelector(".hero-poster");
+      const heroToggle = document.getElementById("hero-video-toggle");
+      const trailerDialog = document.getElementById("trailer-lightbox");
+      const trailerVideo = document.getElementById("trailer-video");
+      const trailerFallback = document.getElementById("trailer-fallback");
+      const trailerStatus = document.getElementById("trailer-status");
+      const trailerOpen = document.getElementById("trailer-open");
+      const trailerClose = document.getElementById("trailer-close");
+
+      let heroLoaded = false;
+      let heroFailed = false;
+      let heroVisible = false;
+      let pageReady = false;
+      let trailerIsOpen = false;
+      let trailerToken = 0;
+
+      function staticOnly() {
+        return reducedMotion.matches || Boolean(connection && connection.saveData);
+      }
+
+      function stopHero() {
+        heroVideo.pause();
+        heroVideo.classList.remove("is-playing");
+      }
+
+      function failHero() {
+        heroFailed = true;
+        stopHero();
+        heroToggle.hidden = true;
+      }
+
+      heroVideo.muted = true;
+      heroVideo.defaultMuted = true;
+      heroVideo.addEventListener("playing", function () {
+        if (staticOnly() || trailerIsOpen || userPaused) {
+          heroVideo.pause();
+          return;
+        }
+        heroVideo.classList.add("is-playing");
+        heroToggle.hidden = false;
+      });
+
+      let userPaused = false;
+
+      function syncHero() {
+        if (staticOnly()) {
+          stopHero();
+          if (heroLoaded) {
+            heroVideo.removeAttribute("autoplay");
+            while (heroVideo.firstChild) heroVideo.removeChild(heroVideo.firstChild);
+            heroVideo.load();
+            heroLoaded = false;
+          }
+          heroToggle.hidden = true;
+          return;
+        }
+        if (heroFailed || !pageReady || !heroVisible || document.hidden || trailerIsOpen) {
+          heroVideo.pause();
+          return;
+        }
+        if (userPaused) return;
+
+        if (!heroLoaded) {
+          const candidates = [
+            { enabled: heroVideo.getAttribute("data-webm") === "true", src: "./assets/video/hero_loop.webm", type: 'video/webm; codecs="vp9, vp8"' },
+            { enabled: heroVideo.getAttribute("data-mp4") === "true", src: "./assets/video/hero_loop.mp4", type: "video/mp4" }
+          ];
+          const chosen = candidates.find(function (c) {
+            if (!c.enabled) return false;
+            if (c.src.endsWith(".webm")) {
+              return Boolean(heroVideo.canPlayType('video/webm; codecs="vp9"') || heroVideo.canPlayType('video/webm; codecs="vp8"'));
+            }
+            return true;
+          });
+          if (!chosen) {
+            heroToggle.hidden = true;
+            return;
+          }
+          loadHero(chosen.src, candidates);
+        }
+        const p = heroVideo.play();
+        if (p && p.catch) p.catch(function () {
+          // The poster remains visible if the browser blocks autoplay.
+          if (!staticOnly() && heroLoaded && !heroFailed) heroToggle.hidden = false;
+          updateToggle();
+        });
+      }
+
+      let heroCurrent = "";
+      function loadHero(src) {
+        while (heroVideo.firstChild) heroVideo.removeChild(heroVideo.firstChild);
+        heroCurrent = src;
+        const source = document.createElement("source");
+        source.src = src;
+        source.type = src.endsWith(".webm") ? "video/webm" : "video/mp4";
+        source.addEventListener("error", heroError);
+        heroVideo.appendChild(source);
+        heroLoaded = true;
+        heroVideo.preload = "auto";
+        heroVideo.load();
+      }
+      function heroError(e) {
+        if (!heroLoaded) return;
+        const target = e.target;
+        if (target && target.tagName === "SOURCE" && target.parentNode !== heroVideo) return;
+        if (heroCurrent.endsWith(".webm") && heroVideo.getAttribute("data-mp4") === "true") {
+          heroVideo.classList.remove("is-playing");
+          loadHero("./assets/video/hero_loop.mp4");
+          syncHero();
+        } else {
+          failHero();
+        }
+      }
+      heroVideo.addEventListener("error", heroError);
+
+      function updateToggle() {
+        heroToggle.textContent = heroVideo.paused ? "Запустить фон" : "Пауза фона";
+      }
+      heroVideo.addEventListener("pause", updateToggle);
+      heroVideo.addEventListener("playing", updateToggle);
+      heroToggle.addEventListener("click", function () {
+        if (heroVideo.paused) {
+          userPaused = false;
+          syncHero();
+        } else {
+          userPaused = true;
+          heroVideo.pause();
+        }
+        updateToggle();
+      });
+
+      const heroSection = document.querySelector(".hero");
+      if ("IntersectionObserver" in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          heroVisible = entries[0].isIntersecting;
+          syncHero();
+        }, { threshold: 0.1 });
+        observer.observe(heroSection);
+      } else {
+        heroVisible = true;
+      }
+
+      function readyHero() {
+        const mobile = mobileQuery.matches || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+        const start = function () { pageReady = true; syncHero(); };
+        if (mobile) {
+          window.setTimeout(function () {
+            if ("requestIdleCallback" in window) window.requestIdleCallback(start, { timeout: 2000 });
+            else start();
+          }, 1200);
+        } else {
+          start();
+        }
+      }
+      if (document.readyState === "complete") readyHero();
+      else window.addEventListener("load", readyHero, { once: true });
+
+      function onPreferenceChange() {
+        syncHero();
+      }
+      if (reducedMotion.addEventListener) reducedMotion.addEventListener("change", onPreferenceChange);
+      else if (reducedMotion.addListener) reducedMotion.addListener(onPreferenceChange);
+      if (connection && connection.addEventListener) connection.addEventListener("change", onPreferenceChange);
+      document.addEventListener("visibilitychange", syncHero);
+
+      // Full trailer with sound
+      function showTrailerFallback() {
+        trailerVideo.pause();
+        trailerVideo.removeAttribute("src");
+        trailerVideo.load();
+        trailerVideo.hidden = true;
+        trailerFallback.hidden = false;
+        trailerStatus.textContent = "Трейлер скоро будет доступен. Капитан, экипаж уже готовит корабль к вылету.";
+      }
+
+      trailerOpen.addEventListener("click", function () {
+        const token = ++trailerToken;
+        trailerIsOpen = true;
+        heroVideo.pause();
+        document.body.style.overflow = "hidden";
+        trailerStatus.textContent = "";
+        if (typeof trailerDialog.showModal === "function") trailerDialog.showModal();
+        else trailerDialog.setAttribute("open", "");
+        trailerClose.focus();
+
+        if (trailerVideo.getAttribute("data-enabled") !== "true") {
+          showTrailerFallback();
+          return;
+        }
+        trailerFallback.hidden = true;
+        trailerVideo.hidden = false;
+        trailerVideo.poster = heroVideo.getAttribute("poster");
+        trailerVideo.src = trailerVideo.getAttribute("data-src");
+        trailerVideo.muted = false;
+        trailerVideo.defaultMuted = false;
+        trailerVideo.volume = 1;
+        trailerVideo.load();
+        const p = trailerVideo.play();
+        if (p && p.catch) p.catch(function (err) {
+          if (token !== trailerToken || !trailerIsOpen) return;
+          if (err && err.name === "NotAllowedError") {
+            trailerStatus.textContent = "Нажмите кнопку воспроизведения, чтобы запустить трейлер.";
+          }
+        });
+      });
+
+      trailerVideo.addEventListener("error", function () {
+        if (trailerIsOpen && trailerVideo.hasAttribute("src")) showTrailerFallback();
+      });
+
+      function closeTrailer() {
+        if (typeof trailerDialog.close === "function" && trailerDialog.open) trailerDialog.close();
+        else {
+          trailerDialog.removeAttribute("open");
+          cleanupTrailer();
+        }
+      }
+      function cleanupTrailer() {
+        if (!trailerIsOpen) return;
+        trailerIsOpen = false;
+        trailerToken++;
+        trailerVideo.pause();
+        trailerVideo.removeAttribute("src");
+        trailerVideo.load();
+        trailerVideo.hidden = true;
+        trailerStatus.textContent = "";
+        document.body.style.overflow = "";
+        trailerOpen.focus({ preventScroll: true });
+        syncHero();
+      }
+      trailerDialog.addEventListener("close", cleanupTrailer);
+      trailerClose.addEventListener("click", closeTrailer);
+      trailerDialog.addEventListener("click", function (e) {
+        if (e.target === trailerDialog) closeTrailer();
+      });
+
+      // Showcase tabs
+      const tabBtns = document.querySelectorAll(".tab-btn");
+      const tabPanels = document.querySelectorAll(".tab-panel");
+      tabBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const target = btn.getAttribute("data-tab");
+          tabBtns.forEach(function (b) {
+            b.classList.toggle("active", b === btn);
+            b.setAttribute("aria-selected", b === btn ? "true" : "false");
+          });
+          tabPanels.forEach(function (p) {
+            p.classList.toggle("active", p.id === "tab-" + target);
+          });
+        });
+      });
+
+      // Gallery scroll buttons
+      const track = document.getElementById("gallery-track");
+      const prevBtn = document.getElementById("gal-prev");
+      const nextBtn = document.getElementById("gal-next");
+      if (track && prevBtn && nextBtn) {
+        prevBtn.addEventListener("click", function () { track.scrollBy({ left: -300, behavior: "smooth" }); });
+        nextBtn.addEventListener("click", function () { track.scrollBy({ left: 300, behavior: "smooth" }); });
+      }
+
+      // Lightbox for both gallery screenshots and showcase art
+      const lb = document.getElementById("lightbox");
+      const lbImg = document.getElementById("lb-img");
+      const lbCap = document.getElementById("lb-caption");
+      const lbClose = document.getElementById("lb-close");
+      const lbPrev = document.getElementById("lb-prev");
+      const lbNext = document.getElementById("lb-next");
+      let items = [];
+      let currentIdx = 0;
+
+      function openLb(list, idx) {
+        items = list;
+        currentIdx = idx;
+        renderLb();
+        lb.classList.add("open");
+        document.body.style.overflow = "hidden";
+      }
+      function renderLb() {
+        const item = items[currentIdx];
+        if (!item) return;
+        lbImg.src = item.src;
+        lbImg.alt = item.caption || "";
+        lbCap.textContent = item.caption || "";
+      }
+      function closeLb() {
+        lb.classList.remove("open");
+        document.body.style.overflow = "";
+      }
+      function stepLb(delta) {
+        if (!items.length) return;
+        currentIdx = (currentIdx + delta + items.length) % items.length;
+        renderLb();
+      }
+
+      document.querySelectorAll("[data-lb-src]").forEach(function (el) {
+        el.addEventListener("click", function () {
+          const parent = el.closest(".gallery-track, .deck-gallery, .planet-gallery, .tab-panel") || document;
+          const siblings = Array.from(parent.querySelectorAll("[data-lb-src]"));
+          const list = siblings.map(function (n) {
+            return { src: n.getAttribute("data-lb-src"), caption: n.getAttribute("data-lb-caption") || "" };
+          });
+          openLb(list, Math.max(0, siblings.indexOf(el)));
+        });
+      });
+
+      lbClose.addEventListener("click", closeLb);
+      lbPrev.addEventListener("click", function () { stepLb(-1); });
+      lbNext.addEventListener("click", function () { stepLb(1); });
+      lb.addEventListener("click", function (e) { if (e.target === lb) closeLb(); });
+      document.addEventListener("keydown", function (e) {
+        if (!lb.classList.contains("open")) return;
+        if (e.key === "Escape") closeLb();
+        if (e.key === "ArrowLeft") stepLb(-1);
+        if (e.key === "ArrowRight") stepLb(1);
+      });
+    })();
+
+      // Hero showcase carousel
+      (function () {
+        const root = document.getElementById("hero-showcase");
+        if (!root) return;
+        const slides = Array.from(root.querySelectorAll(".hero-slide"));
+        const dots = Array.from(root.querySelectorAll(".hero-dot"));
+        const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        let idx = 0, timer = null, paused = false;
+        function show(n) {
+          idx = (n + slides.length) % slides.length;
+          slides.forEach(function (s, i) {
+            const on = i === idx;
+            s.classList.toggle("is-active", on);
+            s.setAttribute("aria-hidden", on ? "false" : "true");
+          });
+          dots.forEach(function (d, i) {
+            d.classList.toggle("is-active", i === idx);
+            d.setAttribute("aria-current", i === idx ? "true" : "false");
+          });
+        }
+        function stop() { if (timer) { clearInterval(timer); timer = null; } }
+        function start() {
+          stop();
+          if (reduce || paused || document.hidden) return;
+          timer = setInterval(function () { show(idx + 1); }, 4000);
+        }
+        root.querySelector(".hero-show-prev").addEventListener("click", function () { show(idx - 1); start(); });
+        root.querySelector(".hero-show-next").addEventListener("click", function () { show(idx + 1); start(); });
+        dots.forEach(function (d, i) { d.addEventListener("click", function () { show(i); start(); }); });
+        root.addEventListener("mouseenter", function () { paused = true; stop(); });
+        root.addEventListener("mouseleave", function () { paused = false; start(); });
+        root.addEventListener("focusin", function () { paused = true; stop(); });
+        root.addEventListener("focusout", function () { paused = false; start(); });
+        document.addEventListener("visibilitychange", function () { if (document.hidden) stop(); else start(); });
+        let tx = null;
+        root.addEventListener("touchstart", function (e) { tx = e.touches[0].clientX; paused = true; stop(); }, { passive: true });
+        root.addEventListener("touchend", function (e) {
+          if (tx !== null) {
+            const dx = e.changedTouches[0].clientX - tx;
+            if (Math.abs(dx) > 40) show(idx + (dx < 0 ? 1 : -1));
+          }
+          tx = null; paused = false; start();
+        }, { passive: true });
+        show(0);
+        start();
+      })();
+  </script>
+</body>
+</html>
