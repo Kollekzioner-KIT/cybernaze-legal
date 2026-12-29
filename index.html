@@ -10,7 +10,7 @@
   <meta property="og:image" content="./assets/og_cover.jpg">
   <link rel="icon" type="image/png" href="./assets/favicon.png?v=3">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png?v=3">
-  <link rel="stylesheet" href="./assets/styles.css?v=8">
+  <link rel="stylesheet" href="./assets/styles.css?v=9">
   <title>CyberNaze: Pulse District — космическая тактическая ролевая игра</title>
 </head>
 <body>
@@ -34,6 +34,7 @@
         <a href="#duel">Гравидуэль</a>
         <a href="#gallery">Кадры</a>
         <a href="#showcase">Витрина</a>
+        <a href="#dlc">Дополнения</a>
         <a href="#roadmap">Развитие</a>
         <a href="#docs">Документы</a>
       </nav>
@@ -357,6 +358,28 @@
         </div>
 
         <div class="news-list">
+          <!-- NEWS ITEM: Анонсировано дополнение «Любовная история» -->
+          <article class="plate news-item">
+            <span class="dlc-status news-dlc-status">В разработке</span>
+            <h3>Анонсировано дополнение «Любовная история»</h3>
+            <picture><source srcset="./assets/dlc/dlc1_love_800.webp?v=39e8c7fe" type="image/webp"><img src="./assets/dlc/dlc1_love_800.jpg?v=ab06b470" width="800" height="450" loading="lazy" decoding="async" alt="СОЛА — голографическая навигационная система на мостике корабля"></picture>
+            <p>Капитан, мы работаем над дополнением о навигаторе СОЛЕ. Узнай её историю и услышь, как голос, который прокладывал тебе курс, становится человеческим. Дополнение в разработке.</p>
+            <div class="news-links">
+              <a href="#dlc-love">Подробнее о дополнении →</a>
+            </div>
+          </article>
+
+          <!-- NEWS ITEM: Анонсировано дополнение «Литейный рубеж» -->
+          <article class="plate news-item">
+            <span class="dlc-status news-dlc-status">В разработке</span>
+            <h3>Анонсировано дополнение «Литейный рубеж»</h3>
+            <picture><source srcset="./assets/dlc/dlc2_foundry_800.webp?v=34db262b" type="image/webp"><img src="./assets/dlc/dlc2_foundry_800.jpg?v=55b0d083" width="800" height="450" loading="lazy" decoding="async" alt="Девять биомов «Литейного рубежа» с промышленными районами колоний"></picture>
+            <p>Капитан, мы работаем над дополнением о производстве в колониях. Строй цеха, соединяй планеты поставками и решай, кому продавать свои товары. У каждой планеты свои преимущества для производства и свои опасности, о которых ты узнаешь заранее. Дополнение в разработке.</p>
+            <div class="news-links">
+              <a href="#dlc-foundry">Подробнее о дополнении →</a>
+            </div>
+          </article>
+
           <!-- NEWS ITEM: 29.12.2026 — первый трейлер -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-29">29.12.2026</time>
@@ -376,7 +399,12 @@
               <a href="#duel">Подробнее о Гравидуэли →</a>
             </div>
           </article>
+        </div>
 
+        <!-- Если новостей больше четырёх, перенесите более старые карточки сюда, новые сверху. Пустой блок на странице не показывается. -->
+        <details class="news-archive">
+          <summary>Все новости</summary>
+          <div class="news-list news-list-archive">
           <!-- NEWS ITEM: 28.12.2026 — KIT Studio в RuStore -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-28">28.12.2026</time>
@@ -396,12 +424,6 @@
               <a href="https://vk.ru/cybernaze" target="_blank" rel="noopener">ВКонтакте →</a>
             </div>
           </article>
-        </div>
-
-        <!-- Если новостей больше четырёх, перенесите более старые карточки сюда, новые сверху. Пустой блок на странице не показывается. -->
-        <details class="news-archive">
-          <summary>Все новости</summary>
-          <div class="news-list news-list-archive">
           </div>
         </details>
       </div>
@@ -1014,6 +1036,114 @@
       </div>
     </section>
 
+    <!-- DLC -->
+    <section class="section dlc-section" id="dlc" aria-labelledby="dlc-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Будущее CyberNaze</span>
+          <h2 id="dlc-title">Дополнения</h2>
+        </div>
+        <div class="dlc-list">
+        <article class="plate dlc-card dlc-card-1" id="dlc-love" aria-labelledby="dlc-love-title">
+          <div class="dlc-card-head">
+            <h3 id="dlc-love-title">CyberNaze: «Любовная история»</h3>
+            <span class="dlc-status">В разработке</span>
+          </div>
+          <div class="dlc-main">
+            <figure class="dlc-art">
+              <picture><source type="image/webp" srcset="./assets/dlc/dlc1_love_800.webp?v=39e8c7fe 800w, ./assets/dlc/dlc1_love.webp?v=f34106bf 1600w" sizes="(max-width: 900px) calc(100vw - 64px), (max-width: 1220px) 58vw, 650px"><img src="./assets/dlc/dlc1_love.jpg?v=b47523be" srcset="./assets/dlc/dlc1_love_800.jpg?v=ab06b470 800w, ./assets/dlc/dlc1_love.jpg?v=b47523be 1600w" sizes="(max-width: 900px) calc(100vw - 64px), (max-width: 1220px) 58vw, 650px" width="1600" height="900" loading="lazy" decoding="async" alt="СОЛА — голографическая навигационная система на мостике корабля"></picture>
+            </figure>
+            <div class="dlc-story">
+                <p>Капитан, в основной игре за прохождение сюжетной цепочки ты получишь СОЛУ — новую навигационную систему своего корабля. Её ядро можно найти среди обломков древнего корабля или на маяке «Аксиома». Сначала она помогает прокладывать курс и даёт преимущество в навигации. Постепенно у неё проявляется характер: она спорит с ВЕКТОРОМ, твоим бортовым наставником, и порой в её словах проскальзывает ревность.</p>
+                <p>В дополнении «Любовная история» ты узнаешь, какой путь предстоит пройти СОЛЕ, чтобы стать человеком. С каждым новым этапом её голос будет звучать всё теплее: механические оттенки постепенно исчезнут, и однажды даже ВЕКТОР вслух заметит эту перемену.</p>
+                <p>Редкие элементы, добытые в колониях Фронтира, откроют новые события этой истории и помогут вашим отношениям стать ближе.</p>
+            </div>
+          </div>
+          <div class="dlc-features">
+            <p class="dlc-features-title"><strong>Что тебя ждёт:</strong></p>
+            <ul>
+                <li>романтическая история капитана и навигатора СОЛЫ;</li>
+                <li>отношения СОЛЫ с капитаном и ВЕКТОРОМ, который останется твоим наставником;</li>
+                <li>голос СОЛЫ, который меняется по мере того, как она становится человеком;</li>
+                <li>редкие элементы Фронтира, открывающие новые сюжетные события и укрепляющие романтическую связь.</li>
+            </ul>
+          </div>
+          <p class="dlc-note"><em>Дополнение в разработке. На мобильных устройствах «Любовная история» будет продаваться отдельно, как покупка внутри игры.</em></p>
+        </article>
+
+        <article class="plate dlc-card dlc-card-2" id="dlc-foundry" aria-labelledby="dlc-foundry-title">
+          <div class="dlc-card-head">
+            <h3 id="dlc-foundry-title">CyberNaze: «Литейный рубеж»</h3>
+            <span class="dlc-status">В разработке</span>
+          </div>
+          <div class="dlc-main">
+            <figure class="dlc-art">
+              <picture><source type="image/webp" srcset="./assets/dlc/dlc2_foundry_800.webp?v=34db262b 800w, ./assets/dlc/dlc2_foundry.webp?v=b22bbaa0 1600w" sizes="(max-width: 680px) calc(100vw - 62px), (max-width: 1220px) calc(100vw - 90px), 1128px"><img src="./assets/dlc/dlc2_foundry.jpg?v=94a018d0" srcset="./assets/dlc/dlc2_foundry_800.jpg?v=55b0d083 800w, ./assets/dlc/dlc2_foundry.jpg?v=94a018d0 1600w" sizes="(max-width: 680px) calc(100vw - 62px), (max-width: 1220px) calc(100vw - 90px), 1128px" width="1600" height="900" loading="lazy" decoding="async" alt="Девять биомов «Литейного рубежа» с промышленными районами колоний"></picture>
+            </figure>
+            <div class="dlc-story">
+                <p>Капитан, твои колонии уже добывают руду, кристаллы и редкие элементы. Скоро они научатся превращать всё это в готовые товары. В дополнении «Литейный рубеж» ты построишь собственные производства на освоенных планетах: от первой плавильни до цехов, где собирают корабельные каркасы и навигационные вычислители.</p>
+                <p>Расставляй станки, подводи к ним энергию и поручай дронам перевозку деталей. Когда одной планете не хватит своих ресурсов, соедини колонии линиями снабжения. Перед отправкой ты увидишь весь путь груза и опасные участки, а затем выберешь: везти его самому, отправить застрахованными дронами или нанять торговый корабль с охраной.</p>
+                <p>Элита привыкла продавать Фронтиру даже простые запчасти по своей цене. Восстанови старые заводы и реши, кому достанется продукция свободных колоний: Хартии Миротворцев, Партизанам Ковчега, Синдикату «Чёрный Контур» или самой Элите.</p>
+            </div>
+          </div>
+          <div class="dlc-features">
+            <p class="dlc-features-title"><strong>Что тебя ждёт:</strong></p>
+            <ul>
+                <li>три новые планеты: вулканический Пепельный Каскад, ледяной Зеркальный Шельф и заросший Живой Круг;</li>
+                <li>промышленные районы в твоих колониях с дронами, конвейерами и энергоядрами;</li>
+                <li>планеты с разными преимуществами и опасностями: на вулканической быстрее выплавляют броню, на ледяной создают электронику, а о приближении извержений и бурь ты узнаешь заранее;</li>
+                <li>производственные цепочки от сырья до сложных изделий;</li>
+                <li>постоянные поставки между колониями и продажа товаров на галактическом рынке;</li>
+                <li>новая история с выбором стороны и тремя концовками.</li>
+            </ul>
+          </div>
+          <p class="dlc-note"><em>Дополнение в разработке. Оно будет самостоятельным: для него не понадобится «Любовная история».</em></p>
+            <div class="dlc-biomes">
+              <h4>Девять биомов</h4>
+              <div class="dlc-biome-grid">
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_v1.webp?v=e60886ed" data-lb-caption="Пепельный Каскад">
+                  <picture><source srcset="./assets/dlc/biome_v1.webp?v=e60886ed" type="image/webp"><img src="./assets/dlc/biome_v1.jpg?v=43ee0afc" width="800" height="450" loading="lazy" decoding="async" alt="Пепельный Каскад"></picture>
+                  <figcaption>Пепельный Каскад</figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_ice.webp?v=a4d0711e" data-lb-caption="Зеркальный Шельф">
+                  <picture><source srcset="./assets/dlc/biome_ice.webp?v=a4d0711e" type="image/webp"><img src="./assets/dlc/biome_ice.jpg?v=1d5cd0a3" width="800" height="450" loading="lazy" decoding="async" alt="Зеркальный Шельф"></picture>
+                  <figcaption>Зеркальный Шельф</figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_bio.webp?v=a4e0194e" data-lb-caption="Живой Круг">
+                  <picture><source srcset="./assets/dlc/biome_bio.webp?v=a4e0194e" type="image/webp"><img src="./assets/dlc/biome_bio.jpg?v=0a520e80" width="800" height="450" loading="lazy" decoding="async" alt="Живой Круг"></picture>
+                  <figcaption>Живой Круг</figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_desert.webp?v=7623be02" data-lb-caption="Пустынные руины">
+                  <picture><source srcset="./assets/dlc/biome_desert.webp?v=7623be02" type="image/webp"><img src="./assets/dlc/biome_desert.jpg?v=a0472add" width="800" height="450" loading="lazy" decoding="async" alt="Пустынные руины"></picture>
+                  <figcaption>Пустынные руины</figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_cryo.webp?v=47ffcbfd" data-lb-caption="Ледяной полигон">
+                  <picture><source srcset="./assets/dlc/biome_cryo.webp?v=47ffcbfd" type="image/webp"><img src="./assets/dlc/biome_cryo.jpg?v=5828ac96" width="800" height="450" loading="lazy" decoding="async" alt="Ледяной полигон"></picture>
+                  <figcaption>Ледяной полигон</figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_shadow.webp?v=790ac7dd" data-lb-caption="Теневой кратер">
+                  <picture><source srcset="./assets/dlc/biome_shadow.webp?v=790ac7dd" type="image/webp"><img src="./assets/dlc/biome_shadow.jpg?v=5a3d0eea" width="800" height="450" loading="lazy" decoding="async" alt="Теневой кратер"></picture>
+                  <figcaption>Теневой кратер</figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_basalt.webp?v=8d186a44" data-lb-caption="Базальтовый разлом">
+                  <picture><source srcset="./assets/dlc/biome_basalt.webp?v=8d186a44" type="image/webp"><img src="./assets/dlc/biome_basalt.jpg?v=53b8263b" width="800" height="450" loading="lazy" decoding="async" alt="Базальтовый разлом"></picture>
+                  <figcaption>Базальтовый разлом</figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_crystal.webp?v=3dd1b091" data-lb-caption="Кристальная степь">
+                  <picture><source srcset="./assets/dlc/biome_crystal.webp?v=3dd1b091" type="image/webp"><img src="./assets/dlc/biome_crystal.jpg?v=26128ed1" width="800" height="450" loading="lazy" decoding="async" alt="Кристальная степь"></picture>
+                  <figcaption>Кристальная степь</figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_toxic.webp?v=a62aadd6" data-lb-caption="Ядовитое болото">
+                  <picture><source srcset="./assets/dlc/biome_toxic.webp?v=a62aadd6" type="image/webp"><img src="./assets/dlc/biome_toxic.jpg?v=749eb96e" width="800" height="450" loading="lazy" decoding="async" alt="Ядовитое болото"></picture>
+                  <figcaption>Ядовитое болото</figcaption>
+                </figure>
+              </div>
+            </div>
+        </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ROADMAP -->
     <section class="section" id="roadmap" aria-labelledby="roadmap-title">
       <div class="container">
@@ -1038,6 +1168,9 @@
             <span class="road-num">03</span>
             <h3>Сюжетные DLC и расширение Фронтира</h3>
             <p>Новые главы кампании, детективные расследования, сектора, боссы и постройки для колоний.</p>
+            <div class="news-links">
+              <a href="#dlc">Дополнения «Любовная история» и «Литейный рубеж» →</a>
+            </div>
           </li>
           <li class="plate road-item">
             <span class="road-num">04</span>
@@ -1471,7 +1604,7 @@
 
       document.querySelectorAll("[data-lb-src]").forEach(function (el) {
         el.addEventListener("click", function () {
-          const parent = el.closest(".gallery-track, .deck-gallery, .planet-gallery, .tab-panel, .open-space-hero, .galaxy-own") || document;
+          const parent = el.closest(".gallery-track, .deck-gallery, .planet-gallery, .tab-panel, .open-space-hero, .galaxy-own, .dlc-biomes") || document;
           const siblings = Array.from(parent.querySelectorAll("[data-lb-src]"));
           const list = siblings.map(function (n) {
             return { src: n.getAttribute("data-lb-src"), caption: n.getAttribute("data-lb-caption") || "" };
