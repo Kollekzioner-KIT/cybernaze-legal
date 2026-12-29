@@ -100,14 +100,14 @@ a:hover { color: #ffffff; }
 .topnav {
   display: flex;
   align-items: center;
-  gap: 4px;
+  gap: 2px;
   flex-wrap: wrap;
 }
 .topnav a {
   color: var(--muted);
-  font-size: 0.9rem;
+  font-size: 0.86rem;
   font-weight: 600;
-  padding: 7px 10px;
+  padding: 7px 7px;
   border-radius: 9px;
   transition: color 0.18s ease, background 0.18s ease;
 }
@@ -1829,4 +1829,112 @@ a.btn-soon:hover { color: #fff; border-color: var(--amber); }
   .news-item { padding: 20px 16px 18px; }
   .news-item h3 { font-size: 1.05rem; }
   .news-archive summary { width: 100%; }
+}
+
+/* Open space and shipyard */
+.open-space {
+  position: relative;
+  overflow: hidden;
+  padding-top: 42px;
+}
+.open-space-stars {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(1.5px 1.5px at 12% 18%, rgba(255,255,255,0.7), transparent 60%),
+    radial-gradient(1px 1px at 28% 42%, rgba(180,230,255,0.7), transparent 60%),
+    radial-gradient(1.5px 1.5px at 63% 22%, rgba(255,230,180,0.65), transparent 60%),
+    radial-gradient(1px 1px at 81% 58%, rgba(255,255,255,0.55), transparent 60%),
+    radial-gradient(1.5px 1.5px at 46% 76%, rgba(190,210,255,0.5), transparent 60%);
+  animation: starDrift 18s linear infinite;
+}
+@keyframes starDrift {
+  from { transform: translate3d(0, 0, 0); opacity: 0.75; }
+  50% { opacity: 1; }
+  to { transform: translate3d(-18px, 12px, 0); opacity: 0.75; }
+}
+.open-space-hero {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(220px, 0.7fr);
+  gap: 28px;
+  align-items: center;
+  padding: 28px;
+  margin-bottom: 22px;
+  overflow: hidden;
+  border-color: rgba(79, 220, 242, 0.38);
+  background:
+    linear-gradient(115deg, rgba(6, 10, 20, 0.88) 0%, rgba(8, 12, 24, 0.72) 48%, rgba(6, 10, 20, 0.55) 100%),
+    url("./art/v4_mech_space_ferrum.webp?v=4") center/cover no-repeat;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.4), 0 0 40px rgba(79, 220, 242, 0.08);
+}
+.open-space-copy h2 {
+  margin: 0 0 12px;
+  font-family: var(--display);
+  font-size: clamp(1.55rem, 3.4vw, 2.45rem);
+  line-height: 1.15;
+  color: #ffffff;
+}
+.open-space-copy p {
+  margin: 0 0 12px;
+  color: #d7e0f0;
+  max-width: 62ch;
+}
+.open-space-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  list-style: none;
+  padding: 0;
+  margin: 8px 0 0;
+}
+.open-space-points li {
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(79, 220, 242, 0.38);
+  background: rgba(8, 14, 26, 0.72);
+  color: var(--cyan-soft);
+  font-size: 0.84rem;
+  font-weight: 600;
+}
+.open-space-feature {
+  flex: none;
+  width: min(100%, 280px);
+  justify-self: end;
+}
+.space-gallery,
+.shipyard-gallery { margin-top: 4px; }
+.shot-card-wide { flex-basis: min(520px, 86vw); }
+.phone-frame-wide {
+  aspect-ratio: 1440 / 1280;
+}
+.phone-frame-wide img { object-fit: contain; background: #04060c; }
+.ship-upgrade-link { margin: 22px 0 0; color: var(--muted); font-size: 0.94rem; }
+.shipyard { padding-top: 28px; }
+
+@media (max-width: 900px) {
+  .open-space-hero {
+    grid-template-columns: 1fr;
+    padding: 20px 16px;
+  }
+  .open-space-feature {
+    width: min(100%, 320px);
+    justify-self: center;
+  }
+}
+@media (max-width: 680px) {
+  .open-space { padding-top: 28px; }
+  .open-space-hero {
+    background:
+      linear-gradient(180deg, rgba(6, 10, 20, 0.9) 0%, rgba(8, 12, 24, 0.78) 100%),
+      url("./art/v4_mech_space_ferrum_mobile.webp?v=4") center/cover no-repeat;
+  }
+  .open-space-copy h2 { font-size: 1.55rem; }
+  .space-gallery .shot-card,
+  .shipyard-gallery .shot-card { flex-basis: 232px; }
+  .shipyard-gallery .shot-card-wide { flex-basis: min(340px, 88vw); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .open-space-stars { animation: none; }
 }
