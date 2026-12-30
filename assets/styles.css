@@ -264,6 +264,8 @@ a:hover { color: #ffffff; }
   flex-direction: column;
   align-items: flex-start;
   gap: 8px;
+  width: max-content;
+  max-width: 100%;
 }
 .cta-voice-meta {
   display: flex;
@@ -271,6 +273,8 @@ a:hover { color: #ffffff; }
   align-items: center;
   gap: 8px 10px;
   margin: 0;
+  width: 0;
+  min-width: 100%;
 }
 .voice-badge {
   display: inline-flex;
@@ -2025,6 +2029,7 @@ a:hover { color: #ffffff; }
   line-height: 1.15;
   color: #ffffff;
 }
+.voice-nowrap { white-space: nowrap; }
 .voice-feature > p:not(.voice-note) {
   margin: 0;
   color: #d7e0f0;
@@ -2032,7 +2037,8 @@ a:hover { color: #ffffff; }
 }
 .voice-feature .voice-note { margin-top: 14px; }
 @media (max-width: 680px) {
-  .cta-download { max-width: 100%; }
+  .cta-download { width: auto; max-width: 100%; }
+  .cta-voice-meta { width: auto; min-width: 0; }
   .voice-section { padding: 20px 0 4px; }
   .voice-feature { padding: 18px 16px; }
   .voice-note { font-size: 0.82rem; }
