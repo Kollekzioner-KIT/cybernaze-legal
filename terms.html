@@ -5,6 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Пользовательское соглашение игры «КиберНаз», ИП Токмаков">
   <title>Пользовательское соглашение — CyberNaze Mobile</title>
+  <script>
+    if (/(^|\.)github\.io$/i.test(location.hostname)) {
+      document.documentElement.classList.add("is-github-pages");
+    }
+  </script>
   <style>
 :root { color-scheme: light dark; --bg:#f6f7fb; --card:#ffffff; --text:#1b1f2a; --muted:#5c6578; --line:#e2e6ef; --accent:#0b6e8a; --link:#0a5f86; }
 @media (prefers-color-scheme: dark) {
@@ -35,9 +40,42 @@ li { margin: 0.25em 0; }
 h3 { font-size: 1.02rem; margin: 1.1em 0 0.3em; }
 code { font-size: 0.92em; }
 @media (max-width: 420px) { h1 { font-size: 1.28rem; } main { padding: 18px 14px 22px; } }
+.ru-mirror-banner { display: none; }
+html.is-github-pages .ru-mirror-banner {
+  display: block;
+  margin: 0;
+  padding: 12px 16px;
+  border: 1px solid var(--accent);
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 12%, var(--card));
+}
+.ru-mirror-link {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  text-align: center;
+}
+html.is-github-pages .ru-mirror-link { color: #ffffff; }
+.ru-mirror-link:hover, .ru-mirror-link:focus-visible { filter: brightness(1.08); }
+.ru-mirror-link:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; }
 </style>
 </head>
 <body>
+  <div class="ru-mirror-banner" id="ru-mirror-banner" hidden>
+    <a class="ru-mirror-link" id="ru-mirror-link" href="https://kollekzioner-kit-cybernaze-legal-f6fe.twc1.net/terms.html">Версия для России</a>
+  </div>
+  <script>
+    if (document.documentElement.classList.contains("is-github-pages")) {
+      document.getElementById("ru-mirror-banner").hidden = false;
+    }
+  </script>
   <div class="wrap">
     <header class="site">
       <div class="brand">CyberNaze Mobile · ru.kit.cybernaze</div>
@@ -100,5 +138,6 @@ code { font-size: 0.92em; }
     </main>
     <footer>Разработчик: ИП Токмаков. Поддержка: <a href="mailto:kit40k@yandex.ru">kit40k@yandex.ru</a></footer>
   </div>
+  <script src="./assets/site-hosts.js?v=1"></script>
 </body>
 </html>

@@ -8,12 +8,28 @@
   <meta property="og:title" content="CyberNaze: Pulse District — космическая тактическая RPG">
   <meta property="og:description" content="2D-вылазки, барная Гравидуэль, орбитальный сканер, живые отсеки корабля, тактический космобой, планетарные базы, гибридные корабли НИОКР и глубокий сюжет.">
   <meta property="og:image" content="./assets/og_cover.jpg">
+  <meta property="og:url" content="./">
   <link rel="icon" type="image/png" href="./assets/favicon.png?v=3">
   <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png?v=3">
-  <link rel="stylesheet" href="./assets/styles.css?v=9">
+  <script>
+    if (/(^|\.)github\.io$/i.test(location.hostname)) {
+      document.documentElement.classList.add("is-github-pages");
+    }
+  </script>
+  <link rel="stylesheet" href="./assets/styles.css?v=10">
   <title>CyberNaze: Pulse District — космическая тактическая ролевая игра</title>
 </head>
 <body>
+  <div class="ru-mirror-banner" id="ru-mirror-banner" hidden>
+    <div class="container ru-mirror-banner-inner">
+      <a class="ru-mirror-link" id="ru-mirror-link" href="https://kollekzioner-kit-cybernaze-legal-f6fe.twc1.net/">Версия для России</a>
+    </div>
+  </div>
+  <script>
+    if (document.documentElement.classList.contains("is-github-pages")) {
+      document.getElementById("ru-mirror-banner").hidden = false;
+    }
+  </script>
   <header class="topbar">
     <div class="container topbar-inner">
       <a class="brand" href="#top">
@@ -1165,6 +1181,7 @@
     </div>
   </dialog>
 
+  <script src="./assets/site-hosts.js?v=1"></script>
   <script>
     (function () {
       const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
