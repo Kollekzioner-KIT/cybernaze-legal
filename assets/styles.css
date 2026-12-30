@@ -1968,3 +1968,51 @@ a:hover { color: #ffffff; }
 @media (prefers-reduced-motion: reduce) {
   .open-space-stars { animation: none; }
 }
+
+/* github.io → Russian mirror */
+.ru-mirror-banner { display: none; }
+html.is-github-pages .ru-mirror-banner {
+  display: block;
+  border-bottom: 1px solid rgba(242, 184, 87, 0.42);
+  background:
+    linear-gradient(90deg, rgba(242, 184, 87, 0.2), rgba(79, 220, 242, 0.12) 55%, rgba(166, 107, 255, 0.16)),
+    rgba(10, 14, 24, 0.96);
+}
+.ru-mirror-banner-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 52px;
+  padding: 8px 0;
+}
+.ru-mirror-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 10px 22px;
+  border-radius: 12px;
+  border: 1px solid rgba(242, 184, 87, 0.7);
+  background: linear-gradient(135deg, rgba(242, 184, 87, 0.28), rgba(242, 184, 87, 0.1));
+  color: #fff4d6;
+  font-family: var(--display);
+  font-size: 0.98rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: 0 0 22px rgba(242, 184, 87, 0.2);
+}
+.ru-mirror-link:hover,
+.ru-mirror-link:focus-visible {
+  color: #ffffff;
+  border-color: var(--amber);
+  background: linear-gradient(135deg, rgba(242, 184, 87, 0.4), rgba(79, 220, 242, 0.16));
+}
+.ru-mirror-link:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 3px;
+}
+@media (max-width: 680px) {
+  .ru-mirror-banner-inner { min-height: 48px; padding: 6px 0; }
+  .ru-mirror-link { width: 100%; font-size: 0.9rem; }
+}
