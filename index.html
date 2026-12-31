@@ -16,7 +16,7 @@
       document.documentElement.classList.add("is-github-pages");
     }
   </script>
-  <link rel="stylesheet" href="./assets/styles.css?v=11">
+  <link rel="stylesheet" href="./assets/styles.css?v=12">
   <title>CyberNaze: Pulse District — космическая тактическая ролевая игра</title>
 </head>
 <body>
@@ -50,7 +50,7 @@
         <a href="#duel">Гравидуэль</a>
         <a href="#gallery">Кадры</a>
         <a href="#showcase">Витрина</a>
-        <a href="#roadmap">Развитие</a>
+        <a href="#roadmap">Дорожная карта</a>
         <a href="#docs">Документы</a>
       </nav>
     </div>
@@ -385,6 +385,16 @@
         </div>
 
         <div class="news-list">
+          <!-- NEWS ITEM: 31.12.2026 — новая дорожная карта -->
+          <article class="plate news-item">
+            <time class="news-date" datetime="2026-12-31">31.12.2026</time>
+            <h3>Что ждёт CyberNaze: новая дорожная карта</h3>
+            <p>Капитан, мы собрали планы развития игры в одном месте: от новогоднего обновления и «Ступеней флагмана» до пошаговых боёв «Право хода» и будущих онлайн-боёв флотилий.</p>
+            <div class="news-links">
+              <a href="#roadmap">Смотреть дорожную карту →</a>
+            </div>
+          </article>
+
           <!-- NEWS ITEM: 30.12.2026 — CyberNaze 1.0 вышла в RuStore -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-30">30.12.2026</time>
@@ -416,6 +426,12 @@
             </div>
           </article>
 
+        </div>
+
+        <!-- Если новостей больше четырёх, перенесите более старые карточки сюда, новые сверху. Пустой блок на странице не показывается. -->
+        <details class="news-archive">
+          <summary>Все новости</summary>
+          <div class="news-list news-list-archive">
           <!-- NEWS ITEM: 28.12.2026 — KIT Studio в RuStore -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-28">28.12.2026</time>
@@ -425,12 +441,7 @@
               <a href="https://www.rustore.ru/catalog/app/ru.kit.cybernaze" target="_blank" rel="noopener">Скачать в RuStore →</a>
             </div>
           </article>
-        </div>
 
-        <!-- Если новостей больше четырёх, перенесите более старые карточки сюда, новые сверху. Пустой блок на странице не показывается. -->
-        <details class="news-archive">
-          <summary>Все новости</summary>
-          <div class="news-list news-list-archive">
           <!-- NEWS ITEM: 30.12.2026 — CyberNaze скоро выходит в RuStore -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-30">30.12.2026</time>
@@ -1072,32 +1083,109 @@
         <div class="section-head">
           <span class="kicker">Планы развития</span>
           <h2 id="roadmap-title">Дорожная карта</h2>
-          <p class="section-lead">CyberNaze развивается поэтапно: от мобильного релиза в RuStore до новых классов кораблей, сюжетных глав и выхода на ПК.</p>
+          <p class="section-lead">Капитан, впереди новые облики флагмана, сражения отрядов и битвы целых флотилий. Рассказываем, что готовим для CyberNaze.</p>
         </div>
 
-        <ol class="roadmap-grid">
-          <li class="plate road-item">
-            <span class="road-num">01</span>
-            <h3>Мобильный релиз в RuStore</h3>
-            <p class="road-status">Вышла 30.12.2026</p>
-            <p>Запуск полной версии на Android с открытым космосом, который генерируется для каждого игрока, 2D-вылазками за добычей и сокровищами, Гравидуэлью, орбитальным сканером, сохранением на устройстве и игрой офлайн.</p>
+        <div class="road-release plate">
+          <span><strong>CyberNaze уже доступна на Android в RuStore.</strong> Открытый космос, вылазки за добычей, орбитальный сканер, «Гравидуэль» и сохранение на устройстве.</span>
+          <span class="road-chip chip-done">Вышла</span>
+        </div>
+
+        <h3 class="road-group-title">Ближайшие обновления</h3>
+        <ol class="roadmap-grid road-grid-3">
+          <li class="plate road-item road-hot">
+            <div class="road-top"><span class="road-version">1.0.2 · Скоро</span><span class="road-chip chip-work">В работе</span></div>
+            <h4>Новый год на борту и честные бои</h4>
+            <ul class="road-list">
+              <li>Новогодний набор <strong>«Праздничное снабжение ВЕКТОРа»</strong> с эксклюзивным обликом дрона <strong>«Звёздный огонь 2027»</strong>. Приобрести набор можно будет до 31 января включительно, а облик останется у вас навсегда.</li>
+              <li>Честные корпоративные бои: улучшения флагмана действительно влияют на ход сражения.</li>
+              <li>Исправления и улучшения навигации, в том числе быстрый переход с карты системы на палубу и обратно.</li>
+            </ul>
           </li>
           <li class="plate road-item">
-            <span class="road-num">02</span>
-            <h3>Новые классы кораблей</h3>
-            <p>Расширение верфи и веток НИОКР: новые корпуса, дополнительные отсеки палуб и экспериментальное вооружение.</p>
+            <div class="road-top"><span class="road-version">1.0.3 · Следующее обновление</span><span class="road-chip chip-next">Следующее</span></div>
+            <h4>Ступени флагмана</h4>
+            <p>Четыре ступени улучшений со своим обликом корабля и новые боевые способности.</p>
+            <p>После них откроется сезонная <strong>«Легенда»</strong>: пять рангов, уникальный облик флагмана за сезон, который останется навсегда, и титул, пока вы держите ранг. Уже открытые ступени флагмана сохранятся между сезонами.</p>
           </li>
           <li class="plate road-item">
-            <span class="road-num">03</span>
-            <h3>Сюжетные DLC и расширение Фронтира</h3>
-            <p>Новые главы кампании, детективные расследования, сектора, боссы и постройки для колоний.</p>
-          </li>
-          <li class="plate road-item">
-            <span class="road-num">04</span>
-            <h3>ПК-версия в VK Play и новые платформы</h3>
-            <p>Выход компьютерной версии в VK Play с адаптацией под широкий экран, а также развитие версий для iPhone и iPad.</p>
+            <div class="road-top"><span class="road-version">1.1.0 · После 1.0.3</span><span class="road-chip chip-work">В работе</span></div>
+            <h4>Право хода</h4>
+            <p>Ведите отряд в пошаговые бои и решайте, кто и куда сделает ход. Связанные между собой сюжетные задания расскажут новые истории Фронтира.</p>
+            <p>Выбирайте путь через секторы: идти дальше за ценной добычей или вернуться на корабль с тем, что уже найдено.</p>
           </li>
         </ol>
+
+        <h3 class="road-group-title">Большая галактика</h3>
+        <ol class="roadmap-grid road-grid-2">
+          <li class="plate road-item">
+            <div class="road-top"><span class="road-version">Позже</span><span class="road-chip chip-plan">В планах</span></div>
+            <h4>Гравидуэль 2.0</h4>
+            <p>Новые дуэли «След поля»: разгоняйте робота, направляйте фишки к центру стола и оставляйте светящиеся следы, которые сами увлекают фишки за собой.</p>
+          </li>
+          <li class="plate road-item">
+            <div class="road-top"><span class="road-version">Позже</span><span class="road-chip chip-plan">В планах</span></div>
+            <h4>Торговля и караваны</h4>
+            <p>Живой рынок галактики: поставки, блокады и договорённости меняют цены. Покупать и продавать товары можно будет только у торговца, у которого стоит ваш корабль. Чем выше репутация у торговца, тем больше он расскажет о рынке.</p>
+          </li>
+          <li class="plate road-item">
+            <div class="road-top"><span class="road-version">Позже</span><span class="road-chip chip-plan">В планах</span></div>
+            <h4>Живое небо</h4>
+            <p>Обновление об устройстве галактики: вспышки, затмения и другие космические явления будут меняться со временем. Следите за космической погодой и выбирайте момент для полёта.</p>
+          </li>
+          <li class="plate road-item">
+            <div class="road-top"><span class="road-version">Позже</span><span class="road-chip chip-plan">В планах</span></div>
+            <h4>Награда за голову</h4>
+            <p>Получите заказ на опасную цель, соберите вместе с экипажем сведения о ней, выберите план захвата и проведите операцию. Но однажды охотники могут прийти и за вами.</p>
+          </li>
+        </ol>
+
+        <h3 class="road-group-title" id="roadmap-online">Флотилии линкоров</h3>
+        <div class="plate road-item road-online">
+          <div class="road-top"><span class="road-version">Позже · Онлайн-бои</span><span class="road-chip chip-plan">В планах</span></div>
+          <h4>Веди в бой свою флотилию</h4>
+          <p>Объедините флагман с линкорами сопровождения для будущих онлайн-боёв против флотов других капитанов. Без интернета можно будет собирать флотилию и сражаться с флотами корпораций.</p>
+          <ol class="road-modes">
+            <li><span class="road-mode-num">Режим 1</span><strong>Стальной строй</strong><span>Распределяйте корабли между левым флангом, центром и правым флангом: атакуйте, прикрывайте союзников и меняйте строй.</span></li>
+            <li><span class="road-mode-num">Режим 2</span><strong>Союзная армада</strong><span>Сезонное сражение вместе с союзниками за орбитальные рубежи: от его исхода зависит, кто контролирует сектор.</span></li>
+            <li><span class="road-mode-num">Режим 3</span><strong>Сближение флотов</strong><span>Быстрый бой, в котором решают дистанция и манёвры.</span></li>
+          </ol>
+          <p class="road-note"><strong>Основная игра остаётся офлайн.</strong> Интернет понадобится для онлайн-боёв против других капитанов, а также, как и сейчас, для покупок и просмотра рекламы.</p>
+        </div>
+
+        <h3 class="road-group-title">Дальше — больше</h3>
+        <ol class="roadmap-grid road-grid-2">
+          <li class="plate road-item">
+            <div class="road-top"><span class="road-version">Позже</span><span class="road-chip chip-plan">В планах</span></div>
+            <h4>Новые классы кораблей</h4>
+            <p>Расширение верфи и научных исследований: новые корпуса, дополнительные отсеки палуб и экспериментальное вооружение.</p>
+          </li>
+          <li class="plate road-item">
+            <div class="road-top"><span class="road-version">Позже</span><span class="road-chip chip-plan">В планах</span></div>
+            <h4>Сюжетные DLC и расширение Фронтира</h4>
+            <p>Новые главы кампании и сюжетные дополнения, детективные расследования, сектора, боссы и постройки для колоний.</p>
+          </li>
+        </ol>
+
+        <h3 class="road-group-title">Платформы</h3>
+        <ol class="roadmap-grid road-grid-3">
+          <li class="plate road-item road-platform">
+            <div class="road-top"><span class="road-version">01 · Android</span><span class="road-chip chip-done">Уже доступно</span></div>
+            <h4>RuStore</h4>
+            <p>Играйте на Android уже сейчас.</p>
+          </li>
+          <li class="plate road-item road-platform">
+            <div class="road-top"><span class="road-version">02 · Следующая платформа</span><span class="road-chip chip-plan">В планах</span></div>
+            <h4>iOS</h4>
+            <p>Версия для iPhone и iPad.</p>
+          </li>
+          <li class="plate road-item road-platform">
+            <div class="road-top"><span class="road-version">03 · После iOS</span><span class="road-chip chip-plan">В планах</span></div>
+            <h4>VK Play</h4>
+            <p>Компьютерная версия, адаптированная под широкий экран.</p>
+          </li>
+        </ol>
+        <p class="road-disclaimer">Это наши планы: состав и порядок обновлений могут измениться.</p>
       </div>
     </section>
 
