@@ -16,7 +16,7 @@
       document.documentElement.classList.add("is-github-pages");
     }
   </script>
-  <link rel="stylesheet" href="./assets/styles.css?v=13">
+  <link rel="stylesheet" href="./assets/styles.css?v=14">
   <title>CyberNaze: Pulse District — космическая тактическая ролевая игра</title>
 </head>
 <body>
@@ -386,6 +386,17 @@
         </div>
 
         <div class="news-list">
+          <!-- NEWS ITEM: Анонсировано дополнение «Литейный рубеж» -->
+          <article class="plate news-item">
+            <span class="dlc-status news-dlc-status">В планах</span>
+            <h3>Анонсировано дополнение «Литейный рубеж»</h3>
+            <picture><source srcset="./assets/dlc/dlc2_foundry_800.webp?v=34db262b" type="image/webp"><img src="./assets/dlc/dlc2_foundry_800.jpg?v=55b0d083" width="800" height="450" loading="lazy" decoding="async" alt="Девять биомов: три новые планеты «Литейного рубежа» и шесть биомов основной игры"></picture>
+            <p>Капитан, в планах дополнение о производстве в колониях. Строй цеха, соединяй планеты поставками и решай, кому продавать свои товары. У каждой планеты свои преимущества для производства и свои опасности, о которых ты узнаешь заранее. Дополнение в планах.</p>
+            <div class="news-links">
+              <a href="#dlc-foundry">Подробнее о дополнении →</a>
+            </div>
+          </article>
+
           <!-- NEWS ITEM: Анонсировано дополнение «Любовная история» -->
           <article class="plate news-item">
             <span class="dlc-status news-dlc-status">В планах</span>
@@ -418,6 +429,12 @@
             </div>
           </article>
 
+        </div>
+
+        <!-- Если новостей больше четырёх, перенесите более старые карточки сюда, новые сверху. Пустой блок на странице не показывается. -->
+        <details class="news-archive">
+          <summary>Все новости</summary>
+          <div class="news-list news-list-archive">
           <!-- NEWS ITEM: 29.12.2026 — первый трейлер -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-29">29.12.2026</time>
@@ -428,12 +445,6 @@
             </div>
           </article>
 
-        </div>
-
-        <!-- Если новостей больше четырёх, перенесите более старые карточки сюда, новые сверху. Пустой блок на странице не показывается. -->
-        <details class="news-archive">
-          <summary>Все новости</summary>
-          <div class="news-list news-list-archive">
           <!-- NEWS ITEM: 29.12.2026 — Гравидуэль -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-29">29.12.2026</time>
@@ -1109,6 +1120,77 @@
           </div>
           <p class="dlc-note"><em>Дополнение в планах. На мобильных устройствах дополнение будет доступно как отдельная покупка внутри игры.</em></p>
         </article>
+
+        <article class="plate dlc-card dlc-card-2" id="dlc-foundry" aria-labelledby="dlc-foundry-title">
+          <div class="dlc-card-head">
+            <h3 id="dlc-foundry-title">CyberNaze: «Литейный рубеж»</h3>
+            <span class="dlc-status">В планах</span>
+          </div>
+          <div class="dlc-main">
+            <figure class="dlc-art">
+              <picture><source type="image/webp" srcset="./assets/dlc/dlc2_foundry_800.webp?v=34db262b 800w, ./assets/dlc/dlc2_foundry.webp?v=b22bbaa0 1600w" sizes="(max-width: 680px) calc(100vw - 62px), (max-width: 1220px) calc(100vw - 90px), 1128px"><img src="./assets/dlc/dlc2_foundry.jpg?v=94a018d0" srcset="./assets/dlc/dlc2_foundry_800.jpg?v=55b0d083 800w, ./assets/dlc/dlc2_foundry.jpg?v=94a018d0 1600w" sizes="(max-width: 680px) calc(100vw - 62px), (max-width: 1220px) calc(100vw - 90px), 1128px" width="1600" height="900" loading="lazy" decoding="async" alt="Девять биомов: три новые планеты «Литейного рубежа» и шесть биомов основной игры"></picture>
+            </figure>
+            <div class="dlc-story">
+                <p>Капитан, твои колонии уже добывают руду, кристаллы и редкие элементы. По нашим планам, они научатся превращать всё это в готовые товары. В дополнении «Литейный рубеж» ты построишь собственные производства на освоенных планетах: от первой плавильни до цехов, где собирают корабельные каркасы и навигационные вычислители.</p>
+                <p>Расставляй станки, подводи к ним энергию и поручай дронам перевозку деталей. Когда одной планете не хватит своих ресурсов, соедини колонии линиями снабжения. Перед отправкой ты увидишь весь путь груза и опасные участки, а затем выберешь: везти его самому, отправить застрахованными дронами или нанять торговый корабль с охраной.</p>
+                <p>Элита привыкла продавать Фронтиру даже простые запчасти по своей цене. Восстанови старые заводы и реши, кому достанется продукция свободных колоний: Хартии Миротворцев, Партизанам Ковчега, Синдикату «Чёрный Контур» или самой Элите.</p>
+            </div>
+          </div>
+          <div class="dlc-features">
+            <p class="dlc-features-title"><strong>Что тебя ждёт:</strong></p>
+            <ul>
+                <li>три новые планеты: вулканический Пепельный Каскад, ледяной Зеркальный Шельф и заросший Живой Круг;</li>
+                <li>промышленные районы в твоих колониях с дронами, конвейерами и энергоядрами;</li>
+                <li>планеты с разными преимуществами и опасностями: на вулканической быстрее выплавляют броню, на ледяной создают электронику, а о приближении извержений и бурь ты узнаешь заранее;</li>
+                <li>производственные цепочки от сырья до сложных изделий;</li>
+                <li>постоянные поставки между колониями и продажа товаров на галактическом рынке;</li>
+                <li>новая история с выбором стороны и тремя концовками.</li>
+            </ul>
+          </div>
+          <p class="dlc-note"><em>Дополнение в планах. Оно будет самостоятельным: для него не понадобится «Любовная история». На мобильных устройствах дополнение будет доступно как отдельная покупка внутри игры.</em></p>
+            <div class="dlc-biomes">
+              <h4>Девять биомов: три новые планеты и шесть биомов основной игры</h4>
+              <p class="dlc-biome-lead">Пепельный Каскад, Зеркальный Шельф и Живой Круг — новые планеты дополнения. Остальные шесть биомов уже есть в основной игре и получат промышленные районы колоний.</p>
+              <div class="dlc-biome-grid">
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_v1.webp?v=e60886ed" data-lb-caption="Пепельный Каскад — новая планета">
+                  <picture><source srcset="./assets/dlc/biome_v1.webp?v=e60886ed" type="image/webp"><img src="./assets/dlc/biome_v1.jpg?v=43ee0afc" width="800" height="450" loading="lazy" decoding="async" alt="Пепельный Каскад — новая планета"></picture>
+                  <figcaption>Пепельный Каскад<span>Новая планета</span></figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_ice.webp?v=a4d0711e" data-lb-caption="Зеркальный Шельф — новая планета">
+                  <picture><source srcset="./assets/dlc/biome_ice.webp?v=a4d0711e" type="image/webp"><img src="./assets/dlc/biome_ice.jpg?v=1d5cd0a3" width="800" height="450" loading="lazy" decoding="async" alt="Зеркальный Шельф — новая планета"></picture>
+                  <figcaption>Зеркальный Шельф<span>Новая планета</span></figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_bio.webp?v=a4e0194e" data-lb-caption="Живой Круг — новая планета">
+                  <picture><source srcset="./assets/dlc/biome_bio.webp?v=a4e0194e" type="image/webp"><img src="./assets/dlc/biome_bio.jpg?v=0a520e80" width="800" height="450" loading="lazy" decoding="async" alt="Живой Круг — новая планета"></picture>
+                  <figcaption>Живой Круг<span>Новая планета</span></figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_desert.webp?v=7623be02" data-lb-caption="Пустынные руины — биом основной игры">
+                  <picture><source srcset="./assets/dlc/biome_desert.webp?v=7623be02" type="image/webp"><img src="./assets/dlc/biome_desert.jpg?v=a0472add" width="800" height="450" loading="lazy" decoding="async" alt="Пустынные руины — биом основной игры"></picture>
+                  <figcaption>Пустынные руины<span>Биом основной игры</span></figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_cryo.webp?v=47ffcbfd" data-lb-caption="Ледяной полигон — биом основной игры">
+                  <picture><source srcset="./assets/dlc/biome_cryo.webp?v=47ffcbfd" type="image/webp"><img src="./assets/dlc/biome_cryo.jpg?v=5828ac96" width="800" height="450" loading="lazy" decoding="async" alt="Ледяной полигон — биом основной игры"></picture>
+                  <figcaption>Ледяной полигон<span>Биом основной игры</span></figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_shadow.webp?v=790ac7dd" data-lb-caption="Теневой кратер — биом основной игры">
+                  <picture><source srcset="./assets/dlc/biome_shadow.webp?v=790ac7dd" type="image/webp"><img src="./assets/dlc/biome_shadow.jpg?v=5a3d0eea" width="800" height="450" loading="lazy" decoding="async" alt="Теневой кратер — биом основной игры"></picture>
+                  <figcaption>Теневой кратер<span>Биом основной игры</span></figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_basalt.webp?v=8d186a44" data-lb-caption="Базальтовый разлом — биом основной игры">
+                  <picture><source srcset="./assets/dlc/biome_basalt.webp?v=8d186a44" type="image/webp"><img src="./assets/dlc/biome_basalt.jpg?v=53b8263b" width="800" height="450" loading="lazy" decoding="async" alt="Базальтовый разлом — биом основной игры"></picture>
+                  <figcaption>Базальтовый разлом<span>Биом основной игры</span></figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_crystal.webp?v=3dd1b091" data-lb-caption="Кристальная степь — биом основной игры">
+                  <picture><source srcset="./assets/dlc/biome_crystal.webp?v=3dd1b091" type="image/webp"><img src="./assets/dlc/biome_crystal.jpg?v=26128ed1" width="800" height="450" loading="lazy" decoding="async" alt="Кристальная степь — биом основной игры"></picture>
+                  <figcaption>Кристальная степь<span>Биом основной игры</span></figcaption>
+                </figure>
+                <figure class="dlc-biome" data-lb-src="./assets/dlc/biome_toxic.webp?v=a62aadd6" data-lb-caption="Ядовитое болото — биом основной игры">
+                  <picture><source srcset="./assets/dlc/biome_toxic.webp?v=a62aadd6" type="image/webp"><img src="./assets/dlc/biome_toxic.jpg?v=749eb96e" width="800" height="450" loading="lazy" decoding="async" alt="Ядовитое болото — биом основной игры"></picture>
+                  <figcaption>Ядовитое болото<span>Биом основной игры</span></figcaption>
+                </figure>
+              </div>
+            </div>
+        </article>
         </div>
       </div>
     </section>
@@ -1201,7 +1283,7 @@
             <h4>Сюжетные DLC и расширение Фронтира</h4>
             <p>Новые главы кампании и сюжетные дополнения, детективные расследования, сектора, боссы и постройки для колоний.</p>
             <div class="news-links">
-              <a href="#dlc">Дополнение «Любовная история» →</a>
+              <a href="#dlc">Дополнения «Любовная история» и «Литейный рубеж» →</a>
             </div>
           </li>
         </ol>
@@ -1630,7 +1712,7 @@
 
       document.querySelectorAll("[data-lb-src]").forEach(function (el) {
         el.addEventListener("click", function () {
-          const parent = el.closest(".gallery-track, .deck-gallery, .planet-gallery, .tab-panel, .open-space-hero, .galaxy-own") || document;
+          const parent = el.closest(".gallery-track, .deck-gallery, .planet-gallery, .tab-panel, .open-space-hero, .galaxy-own, .dlc-biomes") || document;
           const siblings = Array.from(parent.querySelectorAll("[data-lb-src]"));
           const list = siblings.map(function (n) {
             return { src: n.getAttribute("data-lb-src"), caption: n.getAttribute("data-lb-caption") || "" };
