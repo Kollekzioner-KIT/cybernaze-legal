@@ -16,7 +16,7 @@
       document.documentElement.classList.add("is-github-pages");
     }
   </script>
-  <link rel="stylesheet" href="./assets/styles.css?v=12">
+  <link rel="stylesheet" href="./assets/styles.css?v=13">
   <title>CyberNaze: Pulse District — космическая тактическая ролевая игра</title>
 </head>
 <body>
@@ -50,6 +50,7 @@
         <a href="#duel">Гравидуэль</a>
         <a href="#gallery">Кадры</a>
         <a href="#showcase">Витрина</a>
+        <a href="#dlc">Дополнения</a>
         <a href="#roadmap">Дорожная карта</a>
         <a href="#docs">Документы</a>
       </nav>
@@ -385,6 +386,17 @@
         </div>
 
         <div class="news-list">
+          <!-- NEWS ITEM: Анонсировано дополнение «Любовная история» -->
+          <article class="plate news-item">
+            <span class="dlc-status news-dlc-status">В планах</span>
+            <h3>Анонсировано дополнение «Любовная история»</h3>
+            <picture><source srcset="./assets/dlc/dlc1_love_800.webp?v=39e8c7fe" type="image/webp"><img src="./assets/dlc/dlc1_love_800.jpg?v=ab06b470" width="800" height="450" loading="lazy" decoding="async" alt="СОЛА — голографическая навигационная система на мостике корабля"></picture>
+            <p>Капитан, в планах дополнение о навигаторе СОЛЕ. СОЛА появится в одном из будущих обновлений основной игры. Узнай её историю и услышь, как голос, который будет прокладывать тебе курс, станет человеческим. Дополнение в планах.</p>
+            <div class="news-links">
+              <a href="#dlc-love">Подробнее о дополнении →</a>
+            </div>
+          </article>
+
           <!-- NEWS ITEM: 31.12.2026 — новая дорожная карта -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-31">31.12.2026</time>
@@ -416,6 +428,12 @@
             </div>
           </article>
 
+        </div>
+
+        <!-- Если новостей больше четырёх, перенесите более старые карточки сюда, новые сверху. Пустой блок на странице не показывается. -->
+        <details class="news-archive">
+          <summary>Все новости</summary>
+          <div class="news-list news-list-archive">
           <!-- NEWS ITEM: 29.12.2026 — Гравидуэль -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-29">29.12.2026</time>
@@ -426,12 +444,6 @@
             </div>
           </article>
 
-        </div>
-
-        <!-- Если новостей больше четырёх, перенесите более старые карточки сюда, новые сверху. Пустой блок на странице не показывается. -->
-        <details class="news-archive">
-          <summary>Все новости</summary>
-          <div class="news-list news-list-archive">
           <!-- NEWS ITEM: 28.12.2026 — KIT Studio в RuStore -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-28">28.12.2026</time>
@@ -442,20 +454,6 @@
             </div>
           </article>
 
-          <!-- NEWS ITEM: 30.12.2026 — CyberNaze скоро выходит в RuStore -->
-          <article class="plate news-item">
-            <time class="news-date" datetime="2026-12-30">30.12.2026</time>
-            <h3>CyberNaze скоро выходит в RuStore</h3>
-            <p>Капитан, приём! Версия 1.0 готова и уже проходит проверку в магазине. А мы тем временем взялись за следующие обновления:</p>
-            <p>— Тактические операции. Бои станут цепочками секторов, и от ваших действий будет зависеть, какие пути откроются. Захватите генератор, освободите пленных, ослабьте босса или уходите с добычей, пока не поздно. Сюжетные миссии можно будет перепройти в «Архиве операций».</p>
-            <p>— Живой космос. Вспышки, затмения и червоточины будут жить по своему расписанию, а прогноз космической погоды подскажет, когда лететь.</p>
-            <p>— Охота за головами. Вступайте в «Пепельный Легион» и выслеживайте цели вместе с экипажем. Но однажды охотники могут прийти и за вами.</p>
-            <p>— Торговля. Поставки, блокады и договорённости будут менять цены на рынках галактики.</p>
-            <p>Что из этого вы ждёте больше всего? Пишите в комментариях в нашем сообществе.</p>
-            <div class="news-links">
-              <a href="https://vk.ru/cybernaze" target="_blank" rel="noopener">Обсудить ВКонтакте →</a>
-            </div>
-          </article>
           <!-- NEWS ITEM: сообщества Telegram и VK. Дата не указана: в исходных сведениях её нет. -->
           <article class="plate news-item">
             <h3>Экипаж ждёт вас в сообществах</h3>
@@ -1077,6 +1075,44 @@
       </div>
     </section>
 
+    <!-- DLC -->
+    <section class="section dlc-section" id="dlc" aria-labelledby="dlc-title">
+      <div class="container">
+        <div class="section-head">
+          <span class="kicker">Будущее CyberNaze</span>
+          <h2 id="dlc-title">Дополнения</h2>
+        </div>
+        <div class="dlc-list">
+        <article class="plate dlc-card dlc-card-1" id="dlc-love" aria-labelledby="dlc-love-title">
+          <div class="dlc-card-head">
+            <h3 id="dlc-love-title">CyberNaze: «Любовная история»</h3>
+            <span class="dlc-status">В планах</span>
+          </div>
+          <div class="dlc-main">
+            <figure class="dlc-art">
+              <picture><source type="image/webp" srcset="./assets/dlc/dlc1_love_800.webp?v=39e8c7fe 800w, ./assets/dlc/dlc1_love.webp?v=f34106bf 1600w" sizes="(max-width: 900px) calc(100vw - 64px), (max-width: 1220px) 58vw, 650px"><img src="./assets/dlc/dlc1_love.jpg?v=b47523be" srcset="./assets/dlc/dlc1_love_800.jpg?v=ab06b470 800w, ./assets/dlc/dlc1_love.jpg?v=b47523be 1600w" sizes="(max-width: 900px) calc(100vw - 64px), (max-width: 1220px) 58vw, 650px" width="1600" height="900" loading="lazy" decoding="async" alt="СОЛА — голографическая навигационная система на мостике корабля"></picture>
+            </figure>
+            <div class="dlc-story">
+                <p>Капитан, СОЛА появится в одном из будущих обновлений основной игры. За прохождение сюжетной цепочки ты получишь новую навигационную систему своего корабля. Её ядро можно будет найти среди обломков древнего корабля или на маяке «Аксиома». Сначала она будет помогать прокладывать курс и давать преимущество в навигации. Постепенно у неё проявится характер: она будет спорить с ВЕКТОРОМ, твоим бортовым наставником, и порой в её словах будет проскальзывать ревность.</p>
+                <p>В дополнении «Любовная история» ты узнаешь, какой путь предстоит пройти СОЛЕ, чтобы стать человеком. С каждым новым этапом её голос будет звучать всё теплее: механические оттенки постепенно исчезнут, и однажды даже ВЕКТОР вслух заметит эту перемену.</p>
+                <p>Редкие элементы, добытые в колониях Фронтира, откроют новые события этой истории и помогут вашим отношениям стать ближе.</p>
+            </div>
+          </div>
+          <div class="dlc-features">
+            <p class="dlc-features-title"><strong>Что тебя ждёт:</strong></p>
+            <ul>
+                <li>романтическая история капитана и навигатора СОЛЫ;</li>
+                <li>отношения СОЛЫ с капитаном и ВЕКТОРОМ, который останется твоим наставником;</li>
+                <li>голос СОЛЫ, который меняется по мере того, как она становится человеком;</li>
+                <li>редкие элементы Фронтира, открывающие новые сюжетные события и укрепляющие романтическую связь.</li>
+            </ul>
+          </div>
+          <p class="dlc-note"><em>Дополнение в планах. На мобильных устройствах дополнение будет доступно как отдельная покупка внутри игры.</em></p>
+        </article>
+        </div>
+      </div>
+    </section>
+
     <!-- ROADMAP -->
     <section class="section" id="roadmap" aria-labelledby="roadmap-title">
       <div class="container">
@@ -1164,6 +1200,9 @@
             <div class="road-top"><span class="road-version">Позже</span><span class="road-chip chip-plan">В планах</span></div>
             <h4>Сюжетные DLC и расширение Фронтира</h4>
             <p>Новые главы кампании и сюжетные дополнения, детективные расследования, сектора, боссы и постройки для колоний.</p>
+            <div class="news-links">
+              <a href="#dlc">Дополнение «Любовная история» →</a>
+            </div>
           </li>
         </ol>
 
