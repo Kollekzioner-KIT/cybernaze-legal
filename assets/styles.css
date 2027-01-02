@@ -2206,3 +2206,8 @@ html.is-github-pages .ru-mirror-banner {
   #roadmap .road-release > span:first-child { flex-basis: 100%; }
   #roadmap .road-online h4 { font-size: 1.25rem; }
 }
+
+
+#roadmap .road-current {
+  border-color: rgba(110,220,160,.5);
+}

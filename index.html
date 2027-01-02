@@ -16,7 +16,7 @@
       document.documentElement.classList.add("is-github-pages");
     }
   </script>
-  <link rel="stylesheet" href="./assets/styles.css?v=12">
+  <link rel="stylesheet" href="./assets/styles.css?v=13">
   <title>CyberNaze: Pulse District — космическая тактическая ролевая игра</title>
 </head>
 <body>
@@ -359,7 +359,7 @@
           <div class="release-text">
             <span class="kicker">Экипаж ждёт капитана</span>
             <h2 id="release-title">Уже в RuStore</h2>
-            <p>Восстановите корабль, соберите экипаж и отправляйтесь к звёздам. CyberNaze от KIT Studio уже вышла на Android.</p>
+            <p>Восстановите корабль, соберите экипаж и отправляйтесь к звёздам. CyberNaze от KIT Studio уже вышла на Android. Текущая версия — <strong>1.1.0 «Право хода»</strong>.</p>
             <span class="release-dev">Разработчик: KIT Studio</span>
           </div>
           <div class="release-action">
@@ -385,6 +385,17 @@
         </div>
 
         <div class="news-list">
+          <!-- NEWS ITEM: CyberNaze 1.1.0 «Право хода». При публикации вместо подписи можно указать дату выхода через элемент time class="news-date". -->
+          <article class="plate news-item" id="news-110">
+            <time class="news-date" datetime="2027-01-02">02.01.2027</time>
+            <h3>Вышло обновление «Право хода»</h3>
+            <p>Капитан, в RuStore вышла CyberNaze 1.1.0. Тактические операции проходят цепочками пошаговых боёв в 12 разных секторах. После боя выберите маршрут дальше или эвакуируйтесь с добычей. Уровень тревоги меняет доступные пути.</p>
+            <p>На поле боя есть взрывающиеся бочки трёх видов, разрушаемые укрытия, терминалы, пульты тревоги и турели. От выбора пути в сюжетных заданиях зависит исход, а пройденные сюжетные миссии можно перепройти в «Архиве операций» на бортовом терминале.</p>
+            <div class="news-links">
+              <a href="#roadmap">Смотреть дорожную карту →</a>
+            </div>
+          </article>
+
           <!-- NEWS ITEM: 31.12.2026 — новая дорожная карта -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-31">31.12.2026</time>
@@ -416,6 +427,12 @@
             </div>
           </article>
 
+        </div>
+
+        <!-- Если новостей больше четырёх, перенесите более старые карточки сюда, новые сверху. Пустой блок на странице не показывается. -->
+        <details class="news-archive">
+          <summary>Все новости</summary>
+          <div class="news-list news-list-archive">
           <!-- NEWS ITEM: 29.12.2026 — Гравидуэль -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-29">29.12.2026</time>
@@ -426,12 +443,6 @@
             </div>
           </article>
 
-        </div>
-
-        <!-- Если новостей больше четырёх, перенесите более старые карточки сюда, новые сверху. Пустой блок на странице не показывается. -->
-        <details class="news-archive">
-          <summary>Все новости</summary>
-          <div class="news-list news-list-archive">
           <!-- NEWS ITEM: 28.12.2026 — KIT Studio в RuStore -->
           <article class="plate news-item">
             <time class="news-date" datetime="2026-12-28">28.12.2026</time>
@@ -1083,16 +1094,26 @@
         <div class="section-head">
           <span class="kicker">Планы развития</span>
           <h2 id="roadmap-title">Дорожная карта</h2>
-          <p class="section-lead">Капитан, впереди новые облики флагмана, сражения отрядов и битвы целых флотилий. Рассказываем, что готовим для CyberNaze.</p>
+          <p class="section-lead">Капитан, впереди обновлённая «Гравидуэль», новые облики флагмана и битвы целых флотилий. Рассказываем, что готовим для CyberNaze.</p>
         </div>
 
         <div class="road-release plate">
-          <span><strong>CyberNaze уже доступна на Android в RuStore.</strong> Открытый космос, вылазки за добычей, орбитальный сканер, «Гравидуэль» и сохранение на устройстве.</span>
+          <span><strong>CyberNaze 1.1.0 «Право хода» уже доступна на Android в RuStore.</strong> Открытый космос, вылазки за добычей, орбитальный сканер, «Гравидуэль» и сохранение на устройстве.</span>
           <span class="road-chip chip-done">Вышла</span>
         </div>
 
-        <h3 class="road-group-title">Ближайшие обновления</h3>
-        <ol class="roadmap-grid road-grid-3">
+        <h3 class="road-group-title">Уже в игре</h3>
+        <ol class="roadmap-grid road-grid-2">
+          <li class="plate road-item road-current">
+            <div class="road-top"><span class="road-version">1.1.0 · Текущая версия</span><span class="road-chip chip-done">Вышло</span></div>
+            <h4>Право хода</h4>
+            <ul class="road-list">
+              <li>Тактические операции — цепочки пошаговых боёв отряда в 12 разных секторах. После боя выберите маршрут дальше или эвакуируйтесь с добычей. Тревога меняет открытые пути.</li>
+              <li>Взрывающиеся бочки трёх видов (один взрыв может подорвать соседние бочки), разрушаемые укрытия, терминалы, пульты тревоги и турели.</li>
+              <li>Сюжетные цепочки заданий с развилками: от выбора пути зависит исход.</li>
+              <li>Пройденные сюжетные миссии можно перепройти в <strong>«Архиве операций»</strong> на бортовом терминале.</li>
+            </ul>
+          </li>
           <li class="plate road-item">
             <div class="road-top"><span class="road-version">1.0.2 · Вышло, 31.12.2026</span><span class="road-chip chip-done">Вышло</span></div>
             <h4>Новый год на борту и честные бои</h4>
@@ -1102,14 +1123,12 @@
               <li>Исправления и улучшения навигации, в том числе быстрый переход с карты системы на палубу и обратно.</li>
             </ul>
           </li>
+        </ol>
+
+        <h3 class="road-group-title">Ближайшие обновления</h3>
+        <ol class="roadmap-grid road-grid-2">
           <li class="plate road-item">
-            <div class="road-top"><span class="road-version">1.1.0 · Скоро</span><span class="road-chip chip-work">В работе</span></div>
-            <h4>Право хода</h4>
-            <p>Ведите отряд в пошаговые бои и решайте, кто и куда сделает ход. Связанные между собой сюжетные задания расскажут новые истории Фронтира.</p>
-            <p>Выбирайте путь через секторы: идти дальше за ценной добычей или вернуться на корабль с тем, что уже найдено.</p>
-          </li>
-          <li class="plate road-item">
-            <div class="road-top"><span class="road-version">1.2 · После 1.1.0</span><span class="road-chip chip-plan">В планах</span></div>
+            <div class="road-top"><span class="road-version">1.2 · Следующее обновление</span><span class="road-chip chip-plan">В планах</span></div>
             <h4>Гравидуэль 2.0</h4>
             <p>Полностью переработанная дуэль в баре: оба робота на одном столе, рывки оставляют гравитационные следы, которые уводят фишки, а набор фишек с особыми свойствами меняет тактику партии.</p>
           </li>
@@ -1175,14 +1194,14 @@
             <p>Играйте на Android уже сейчас.</p>
           </li>
           <li class="plate road-item road-platform">
-            <div class="road-top"><span class="road-version">02 · Следующая платформа</span><span class="road-chip chip-plan">В планах</span></div>
-            <h4>iOS</h4>
-            <p>Версия для iPhone и iPad.</p>
+            <div class="road-top"><span class="road-version">02 · ПК</span><span class="road-chip chip-plan">В планах</span></div>
+            <h4>Steam и VK Play</h4>
+            <p>Компьютерная версия для широкого экрана.</p>
           </li>
           <li class="plate road-item road-platform">
-            <div class="road-top"><span class="road-version">03 · После iOS</span><span class="road-chip chip-plan">В планах</span></div>
-            <h4>VK Play</h4>
-            <p>Компьютерная версия, адаптированная под широкий экран.</p>
+            <div class="road-top"><span class="road-version">03 · iPhone</span><span class="road-chip chip-plan">В планах</span></div>
+            <h4>iOS</h4>
+            <p>Версия для iPhone.</p>
           </li>
         </ol>
         <p class="road-disclaimer">Это наши планы: состав и порядок обновлений могут измениться.</p>
